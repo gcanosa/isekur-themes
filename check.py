@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Checks the themes in themes/ the way iSekur reads them, and keeps index.json and the README table in step.
 
-  python3 check.py          check everything (CI runs this; exit 1 on any error)
+  python3 check.py          check everything (a pull request runs this; exit 1 on any error). A missing or old sha256 and a
+                            missing "added" date are only notes: a pull request made on the GitHub website can't work them out
   python3 check.py --fix    write each theme's sha256 (and a missing "added" date) into index.json and refresh the table in README.md
+                            (main runs this after every merge and commits the result)
 """
 import datetime, glob, hashlib, json, os, re, subprocess, sys
 
@@ -159,7 +161,7 @@ def check_entry(e):
         errs.append("index.json: github is a user name, without @ or a link")
     if len(e.get("contact", "")) > 100:
         errs.append("index.json: contact over 100 characters")
-    if not re.fullmatch(r"\d{4}-\d\d-\d\d", e.get("added", "")):
+    if "added" in e and not re.fullmatch(r"\d{4}-\d\d-\d\d", e["added"]):
         errs.append("index.json: added must be a date, YYYY-MM-DD (python3 check.py --fix fills it)")
     return errs
 
@@ -175,6 +177,7 @@ def main():
     index = load_index()
     by_file = {e["name"]: e for e in index}
     failed = False
+    later = []  # what --fix fills in after the merge
     for path in files:
         name = os.path.basename(path)[:-6]
         errs, _ = check_theme(path)
@@ -184,13 +187,15 @@ def main():
         else:
             if fix and not entry.get("added"):
                 entry["added"] = added_on(path)
+            if not entry.get("added"):
+                later.append(f"{name}.theme: the added date")
             errs += check_entry(entry)
             sha = hashlib.sha256(open(path, "rb").read()).hexdigest()
             if entry.get("sha256") != sha:
                 if fix:
                     entry["sha256"] = sha
                 else:
-                    errs.append("index.json: sha256 does not match the file (run python3 check.py --fix)")
+                    later.append(f"{name}.theme: the sha256")
         for e in errs:
             print(f"{name}.theme: {e}")
         failed |= bool(errs)
@@ -206,6 +211,8 @@ def main():
         refresh_readme(index)
         print("index.json and README.md updated")
         return 0 if not failed else 1
+    for n in later:
+        print(f"note: {n} is filled in after the merge (or now, with python3 check.py --fix)")
     print(f"{len(files)} themes checked" + ("" if not failed else ": errors above"))
     return 1 if failed else 0
 
@@ -215,8 +222,9 @@ def refresh_readme(index):
     text = open(path, encoding="utf-8").read()
     rows = ["| Theme | Author | What it looks like | Install |", "|---|---|---|---|"]
     for e in index:
-        shot = f"![{e['name']}](screenshots/{e['name']}.png)" if os.path.exists(os.path.join(HERE, "screenshots", e["name"] + ".png")) else ""
-        rows.append(f"| **{e['name']}** | {e['author']} | {(e['description'] + ' ' + shot).strip()} | [.theme](themes/{e['name']}.theme) |")
+        png = f"screenshots/{e['name']}.png"  # a thumbnail; a click opens the full picture
+        shot = f'<br><a href="{png}"><img src="{png}" alt="{e["name"]}" width="240"></a>' if os.path.exists(os.path.join(HERE, png)) else ""
+        rows.append(f"| **{e['name']}** | {e['author']} | {e['description'] + shot} | [.theme](themes/{e['name']}.theme) |")
     block = "<!-- themes:start -->\n" + "\n".join(rows) + "\n<!-- themes:end -->"
     text = re.sub(r"<!-- themes:start -->.*<!-- themes:end -->", lambda m: block, text, flags=re.S)
     open(path, "w", encoding="utf-8").write(text)

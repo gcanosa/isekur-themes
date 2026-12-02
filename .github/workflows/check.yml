@@ -1,8 +1,27 @@
 name: check
-on: [push, pull_request]
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: write  # main: the commit below (a pull request from a fork still gets a read-only token)
+concurrency: check-${{ github.ref }}  # two merges in a row: one after the other
 jobs:
   themes:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - run: python3 check.py
+        with:
+          fetch-depth: 0  # the added date is the day a theme's first commit made it
+      - if: github.event_name == 'pull_request'
+        run: python3 check.py
+      # main: what a pull request made on the GitHub website can't work out (the sha256, the added date, the README
+      # table), filled in and committed. iSekur refuses a theme whose sha256 doesn't match, so main can't wait for a person
+      - if: github.event_name == 'push'
+        run: |
+          python3 check.py --fix
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -am "index.json and README: sha256, added date and the theme table, filled in after the merge"
+          git pull --rebase && git push
