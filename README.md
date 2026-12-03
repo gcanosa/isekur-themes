@@ -119,9 +119,10 @@ nothing.
 ```
 
 - `github` (your user name, no `@`) and `contact` (an email or an `https://` page) are optional and public once
-  merged: leave out the ones you don't want shown.
+  merged: leave out (or leave empty) the ones you don't want shown.
 - `index.json` is a list: put a comma between your entry and the one before it.
-- Leave `sha256` empty and don't add an `added` date. Both are filled in when your theme is merged.
+- Leave `sha256` empty and leave out `added` (an empty `"added": ""` is fine too). Both are filled in when your theme
+  is merged.
 
 <details open>
 <summary><b>On the GitHub website</b> (nothing to install)</summary>

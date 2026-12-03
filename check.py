@@ -157,11 +157,12 @@ def check_entry(e):
     errs = [f"index.json: {f} is empty" for f in ("author", "description") if not e.get(f)]
     if len(e.get("description", "")) > 140:
         errs.append("index.json: description over 140 characters")
-    if "github" in e and not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}", e["github"]):
+    # an empty optional field counts as left out: people editing on the website blank the fields they skip
+    if e.get("github") and not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9-]{0,38}", e["github"]):
         errs.append("index.json: github is a user name, without @ or a link")
     if len(e.get("contact", "")) > 100:
         errs.append("index.json: contact over 100 characters")
-    if "added" in e and not re.fullmatch(r"\d{4}-\d\d-\d\d", e["added"]):
+    if e.get("added") and not re.fullmatch(r"\d{4}-\d\d-\d\d", e["added"]):
         errs.append("index.json: added must be a date, YYYY-MM-DD (python3 check.py --fix fills it)")
     return errs
 
