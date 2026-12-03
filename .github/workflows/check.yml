@@ -3,6 +3,11 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:  # Actions → check → Run workflow: the screenshots of the themes named (or all) made again
+    inputs:
+      themes:
+        description: "themes to photograph again, by name, space separated, or all (empty: the missing ones)"
+        required: false
 permissions:
   contents: write  # main: the commit below (a pull request from a fork still gets a read-only token)
 concurrency: check-${{ github.ref }}  # two merges in a row: one after the other
@@ -24,4 +29,61 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git commit -am "index.json and README: sha256, added date and the theme table, filled in after the merge"
+          git pull --rebase && git push
+
+  # main: a picture of each theme that is new, changed or without one, made here so that every theme has one and
+  # they all look alike: the site's scripted chat (isekur-site/tools/shots) on a scratch SekurIRCd, iSekur in tmux,
+  # the capture turned into a page and photographed in Chrome. Then the README table and a commit, as above
+  screenshots:
+    if: github.event_name != 'pull_request'
+    needs: themes  # after its commit: checked out below as main
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main, fetch-depth: 0, path: isekur-themes }
+      - id: which
+        working-directory: isekur-themes
+        env: { ASKED: "${{ inputs.themes }}", BEFORE: "${{ github.event.before }}" }
+        run: |
+          all=$(ls themes | sed -n 's/\.theme$//p')
+          if [ "$ASKED" = all ]; then t=$all
+          elif [ -n "$ASKED" ]; then t=$ASKED
+          else
+            [ -n "$BEFORE" ] && t=$(git diff --name-only "$BEFORE" HEAD -- themes | sed -n 's|^themes/\(.*\)\.theme$|\1|p')
+            for n in $all; do [ -f "screenshots/$n.png" ] || t="$t $n"; done
+          fi
+          # only names of theme files that exist here (check.py keeps those to letters, digits and dashes)
+          names=$(for n in $t; do [ -f "themes/$n.theme" ] && echo "$n"; done | sort -u | xargs)
+          echo "themes: ${names:-none}"
+          echo "names=$names" >> "$GITHUB_OUTPUT"
+      - if: steps.which.outputs.names != ''
+        uses: actions/checkout@v5
+        with: { repository: gcanosa/iSekur, path: iSekur, persist-credentials: false }
+      - if: steps.which.outputs.names != ''
+        uses: actions/checkout@v5
+        with: { repository: gcanosa/sekurircd, path: sekurircd, persist-credentials: false }
+      - if: steps.which.outputs.names != ''
+        uses: actions/checkout@v5
+        with: { repository: gcanosa/isekur-site, path: isekur-site, persist-credentials: false }
+      - if: steps.which.outputs.names != ''
+        run: |
+          sudo apt-get update && sudo apt-get install -y libssl-dev tmux fonts-dejavu-core
+          make -C iSekur -j4 && make -C sekurircd -j4
+          npm install --no-save --prefix "$RUNNER_TEMP/pw" playwright-core
+      - if: steps.which.outputs.names != ''
+        env:
+          NAMES: ${{ steps.which.outputs.names }}
+          PWC: ${{ runner.temp }}/pw/node_modules/playwright-core
+          CHROME: /usr/bin/google-chrome  # the runner's own Chrome
+          SHOT_TMUX: /usr/bin/tmux
+        run: isekur-site/tools/shots/themes.sh $NAMES
+      - if: steps.which.outputs.names != ''
+        working-directory: isekur-themes
+        run: |
+          python3 check.py --fix
+          git add screenshots README.md index.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Screenshots: $(cd screenshots && git diff --cached --name-only . | xargs -n1 basename | sed 's/\.png$//' | xargs), made after the merge"
           git pull --rebase && git push

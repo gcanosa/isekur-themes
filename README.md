@@ -100,7 +100,7 @@ nothing.
 |---|---|---|
 | Your theme | `themes/<your-name>.theme` | required |
 | Its details | an entry in [`index.json`](index.json) | required |
-| A picture of iSekur in it | `screenshots/<your-name>.png`, under 300 KB | optional |
+| A picture of iSekur in it | `screenshots/<your-name>.png` | made for you after the merge |
 
 **The name:** lowercase letters, digits and dashes, 2 to 40 characters, and not one iSekur ships
 (`dracula`, `nocolor`...).
@@ -136,12 +136,10 @@ nothing.
    - Name it `themes/your-name.theme` (typing the `/` makes the folder).
    - Paste the template and change the colors.
    - Press **Commit changes…**, choose **Create a new branch for this commit**, name it `add-your-name`, and
-     press **Propose changes**. If GitHub shows an "Open a pull request" page now, leave it for step 6.
+     press **Propose changes**. If GitHub shows an "Open a pull request" page now, leave it for step 5.
 4. **Add your details.** Pick the `add-your-name` branch in the branch menu, open `index.json`, press the
    ✏️ pencil, add your entry, and commit to the same branch.
-5. **Screenshot** (optional). On the same branch, open the `screenshots` folder, choose **Add file → Upload
-   files**, upload `your-name.png`, and commit to the same branch.
-6. **Open the pull request.** Press **Contribute → Open pull request**. The base must be
+5. **Open the pull request.** Press **Contribute → Open pull request**. The base must be
    `gcanosa/isekur-themes`, branch `main`. Say what the theme is for, then **Create pull request**.
 
 To try your theme in iSekur first, download your file from your fork into `~/.config/isekur/themes/` and run
@@ -181,7 +179,7 @@ To try your theme in iSekur first, download your file from your fork into `~/.co
    cp themes/your-name.theme ~/.config/isekur/themes/ # and /theme your-name in iSekur
    ```
 
-4. **Add your entry** to `index.json`, and `screenshots/your-name.png` if you made one.
+4. **Add your entry** to `index.json`.
 5. **Check.** It must end with no errors (the notes about the sha256 and the date are fine):
 
    ```sh
@@ -191,7 +189,7 @@ To try your theme in iSekur first, download your file from your fork into `~/.co
 6. **Commit and push:**
 
    ```sh
-   git add themes/your-name.theme index.json          # and screenshots/your-name.png
+   git add themes/your-name.theme index.json
    git commit -m "Add the your-name theme"
    git push -u origin add-your-name
    ```
@@ -211,8 +209,9 @@ To try your theme in iSekur first, download your file from your fork into `~/.co
 - **The check runs on your pull request.** If it fails, its log names the file and the line. Fix it on the same
   branch (edit and commit on the website, or commit and `git push`) and the pull request picks it up.
 - **A maintainer reviews it:** that it reads well, that the name is free, and that the description is honest.
-- **Once it's merged**, the sha256, the date and the table above are filled in by themselves, and your theme shows
-  under **Available** in everyone's `/theme`.
+- **Once it's merged**, the sha256, the date, the table above and a screenshot of iSekur in your theme (the same chat
+  as every other theme's) are made by themselves, and your theme shows under **Available** in everyone's `/theme`.
+  Change the theme later and its screenshot is made again.
 
 > [!IMPORTANT]
 > By contributing, you agree your theme is released under GPL-3.0-or-later, like iSekur (see [LICENSE](LICENSE)).
