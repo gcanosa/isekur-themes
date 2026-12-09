@@ -284,6 +284,8 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 | `mirc_colors` | `on` or `off` (off shows mIRC color codes as plain text) |
 | `frame_radius`, `frame_gap` | `0` to `24` (pixels): the webchat's chat as a window beside the tab list, with rounded corners and a gap of the tab list's color around it |
 | `frame_shadow` | `on` or `off` (a shadow around that window) |
+| `font_size` | `8` to `40` (pixels): the webchat's text size; a user's own `/set web_font_size` wins |
+| `crt` | `on` or `off`: the webchat gets a soft glow around the text and faint scanlines, like a CRT |
 
 </details>
 

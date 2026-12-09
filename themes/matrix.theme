@@ -1,5 +1,8 @@
 # matrix: green phosphor on black, like falling code. Written for iSekur; see matrix-light for the daytime version.
 
+# The webchat is made for the free font VT323 (fonts.google.com/specimen/VT323); iSekur says where to get it.
+# crt = on gives it a CRT glow and scanlines.
+
 [colors]
 default         = #00ff41 #000000
 topic           = #00cc33 #031a08
@@ -61,4 +64,7 @@ nick_width     = 12
 timestamp      = %H:%M
 nick_brackets  = <>
 event_marker   = *
-font           = ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace
+font           = "VT323", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace
+font_size      = 19
+crt            = on
+

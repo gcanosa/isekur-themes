@@ -1,5 +1,7 @@
 # matrix-light: the Matrix by day, deep green on pale green-white. Written for iSekur; see matrix for the dark one.
 
+# The webchat is made for the free font VT323 (fonts.google.com/specimen/VT323); iSekur says where to get it.
+
 [colors]
 default         = #003b0f #eefaf0
 topic           = #00501a #d5efdb
@@ -61,4 +63,6 @@ nick_width     = 12
 timestamp      = %H:%M
 nick_brackets  = <>
 event_marker   = *
-font           = ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace
+font           = "VT323", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace
+font_size      = 19
+
