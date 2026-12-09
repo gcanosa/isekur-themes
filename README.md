@@ -48,10 +48,14 @@ Generated from [index.json](index.json), which lists every theme here with its a
 <!-- themes:start -->
 | Theme | Author | What it looks like | Install |
 |---|---|---|---|
+| **amoled** | Gerardo Canosa | The Lounge's AMOLED theme (by realies) with its layout: true black with blue accents, tabs down the left, rounded window<br><a href="screenshots/amoled.png"><img src="screenshots/amoled.png" alt="amoled" width="240"></a> | [.theme](themes/amoled.theme) |
 | **example-ocean** | Gerardo Canosa | A dark navy theme with cyan and mint accents; the model that docs/template.theme explains line by line<br><a href="screenshots/example-ocean.png"><img src="screenshots/example-ocean.png" alt="example-ocean" width="240"></a> | [.theme](themes/example-ocean.theme) |
 | **lounge** | Gerardo Canosa | The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)<br><a href="screenshots/lounge.png"><img src="screenshots/lounge.png" alt="lounge" width="240"></a> | [.theme](themes/lounge.theme) |
 | **lounge-morning** | Gerardo Canosa | The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)<br><a href="screenshots/lounge-morning.png"><img src="screenshots/lounge-morning.png" alt="lounge-morning" width="240"></a> | [.theme](themes/lounge-morning.theme) |
+| **matrix** | Gerardo Canosa | Green phosphor on black, like falling code, with <nick> brackets and a monospace font<br><a href="screenshots/matrix.png"><img src="screenshots/matrix.png" alt="matrix" width="240"></a> | [.theme](themes/matrix.theme) |
+| **matrix-light** | Gerardo Canosa | The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font<br><a href="screenshots/matrix-light.png"><img src="screenshots/matrix-light.png" alt="matrix-light" width="240"></a> | [.theme](themes/matrix-light.theme) |
 | **mc** | Koragg Knightwolf | A MidnightCommander/mc inspired theme.<br><a href="screenshots/mc.png"><img src="screenshots/mc.png" alt="mc" width="240"></a> | [.theme](themes/mc.theme) |
+| **zenburn** | Gerardo Canosa | The Lounge's Zenburn theme (by JP Smith) with its layout: low-contrast browns and greens, tabs down the left, rounded window<br><a href="screenshots/zenburn.png"><img src="screenshots/zenburn.png" alt="zenburn" width="240"></a> | [.theme](themes/zenburn.theme) |
 <!-- themes:end -->
 
 ## Install a theme

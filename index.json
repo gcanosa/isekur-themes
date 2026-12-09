@@ -1,5 +1,14 @@
 [
   {
+    "name": "amoled",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "The Lounge's AMOLED theme (by realies) with its layout: true black with blue accents, tabs down the left, rounded window",
+    "file": "themes/amoled.theme",
+    "sha256": "43f59f9c55a41f34e57a974b5a233d3a2fcfafc2cf967c8a4d4b490c59dafe01",
+    "added": "2026-12-09"
+  },
+  {
     "name": "example-ocean",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
@@ -27,6 +36,24 @@
     "added": "2026-12-09"
   },
   {
+    "name": "matrix",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "Green phosphor on black, like falling code, with <nick> brackets and a monospace font",
+    "file": "themes/matrix.theme",
+    "sha256": "c5b1e192bad39551a5973f8809206c1dc02b5187a7f1d10820a4a371c111ebc7",
+    "added": "2026-12-09"
+  },
+  {
+    "name": "matrix-light",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font",
+    "file": "themes/matrix-light.theme",
+    "sha256": "4b7d909fd8775deae01a45303d972796b5cfe5c7fab756c04bad0d3383111b8f",
+    "added": "2026-12-09"
+  },
+  {
     "name": "mc",
     "author": "Koragg Knightwolf",
     "github": "KoraggKnightWolf",
@@ -41,30 +68,7 @@
     "github": "gcanosa",
     "description": "The Lounge's Zenburn theme (by JP Smith) with its layout: low-contrast browns and greens, tabs down the left, rounded window",
     "file": "themes/zenburn.theme",
-    "sha256": ""
-  },
-  {
-    "name": "amoled",
-    "author": "Gerardo Canosa",
-    "github": "gcanosa",
-    "description": "The Lounge's AMOLED theme (by realies) with its layout: true black with blue accents, tabs down the left, rounded window",
-    "file": "themes/amoled.theme",
-    "sha256": ""
-  },
-  {
-    "name": "matrix",
-    "author": "Gerardo Canosa",
-    "github": "gcanosa",
-    "description": "Green phosphor on black, like falling code, with <nick> brackets and a monospace font",
-    "file": "themes/matrix.theme",
-    "sha256": ""
-  },
-  {
-    "name": "matrix-light",
-    "author": "Gerardo Canosa",
-    "github": "gcanosa",
-    "description": "The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font",
-    "file": "themes/matrix-light.theme",
-    "sha256": ""
+    "sha256": "0cdaca1a298d4b4d7d2f3a46ffd28b17a07c6394a0aafb42dd1c0fe5a4e9b19f",
+    "added": "2026-12-09"
   }
 ]
