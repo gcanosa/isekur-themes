@@ -6,7 +6,7 @@
 default         = #f3f3f3 #303e4a
 topic           = #b7c5d1 #303e4a
 tabbar          = #b7c5d1 #415364
-tab_server      = #ffffff #415364 bold
+tab_server      = #84ce88 #415364 bold
 tab_home        = #84ce88 #415364 bold
 tab_active      = #ffffff #303e4a bold
 tab_data        = #b7c5d1 #415364

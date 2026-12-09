@@ -6,7 +6,7 @@
 default         = #eeeeee #000000
 topic           = #9b9b9b #000000
 tabbar          = #9b9b9b #000000
-tab_server      = #eeeeee #000000 bold
+tab_server      = #2980b9 #000000 bold
 tab_home        = #2980b9 #000000 bold
 tab_active      = #eeeeee #111111 bold
 tab_data        = #9b9b9b #000000

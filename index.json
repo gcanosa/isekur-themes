@@ -5,7 +5,7 @@
     "github": "gcanosa",
     "description": "The Lounge's AMOLED theme (by realies) with its layout: true black with blue accents, tabs down the left, rounded window",
     "file": "themes/amoled.theme",
-    "sha256": "43f59f9c55a41f34e57a974b5a233d3a2fcfafc2cf967c8a4d4b490c59dafe01",
+    "sha256": "6778904900abe5d887b72fb5c65feadbb0b022131cadbec904aba3125c876c20",
     "added": "2026-12-09"
   },
   {
@@ -23,7 +23,7 @@
     "github": "gcanosa",
     "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge.theme",
-    "sha256": "d66ca32cf54d4b73eb229fd41bf7011d87696d8ab4c7f2e4a5650db2c8a5c0a7",
+    "sha256": "3be02a095e942efa190d507b47bbfaed889adfaeb5ceec06e6349a6b8bcadaee",
     "added": "2026-12-09"
   },
   {
@@ -32,7 +32,7 @@
     "github": "gcanosa",
     "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge-morning.theme",
-    "sha256": "eec19229c4aad13b25f0d332e9740a7b3141fda3a87b3ea4d900957505b64e01",
+    "sha256": "3e864f3ce1e419d4f4591912eeb88f395efadb74a2cac002bf26f72094dd77c8",
     "added": "2026-12-09"
   },
   {
@@ -68,7 +68,7 @@
     "github": "gcanosa",
     "description": "The Lounge's Zenburn theme (by JP Smith) with its layout: low-contrast browns and greens, tabs down the left, rounded window",
     "file": "themes/zenburn.theme",
-    "sha256": "0cdaca1a298d4b4d7d2f3a46ffd28b17a07c6394a0aafb42dd1c0fe5a4e9b19f",
+    "sha256": "8d4e71413040a4ca99fdf097ad5ce5efec7c62e62166553cdcc13859f900368d",
     "added": "2026-12-09"
   }
 ]
