@@ -66,6 +66,8 @@ palette = #4cc9f0 #7ae7c7 #ffb703 #f4a261 #c3a6ff #90e0ef #ffd166 #8ecae6
 [layout]
 # nicklist        = on        on | off: the nick list on the right
 # nicklist_width  = 18        columns for the nick list
+# tab_bar_position = top      top | left | right: the terminal's tabs, as a bar on top or a tree down that side
+#                             (the user's /set tab_bar_position beats it; the webchat's tabs are always down the left)
 # tab_bar_width   = 20        columns for the tab list
 # nick_width      = 12        columns for the nick in the chat (0: no fixed width)
 # separator       = │         the line between the tab list and the chat
@@ -75,3 +77,6 @@ palette = #4cc9f0 #7ae7c7 #ffb703 #f4a261 #c3a6ff #90e0ef #ffd166 #8ecae6
 # font            = ui-monospace, monospace   the webchat's font stack
 # window          = mac       dialog window buttons in the webchat: mac | win95; unset: the title on the border
 # mirc_colors     = on        off: mIRC color codes in messages show as plain text
+# frame_radius    = 0         webchat: the chat as a window beside the tab list, its corners rounded this many px (0-24)
+# frame_gap       = 0         webchat: px of the tab list's color around that window (0-24)
+# frame_shadow    = off       webchat: on casts a shadow from that window

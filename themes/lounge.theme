@@ -1,0 +1,68 @@
+# lounge: The Lounge's light Default theme, ported to iSekur (https://github.com/thelounge/thelounge, MIT).
+# The layout too: a dark slate sidebar for the tabs, a white chat with the nick list on the right,
+# grey times, bare nicks, and in the webchat The Lounge's rounded, shadowed window and sans-serif font.
+
+[colors]
+default         = #222222 #ffffff
+topic           = #6c797a #ffffff
+tabbar          = #b7c5d1 #415364
+tab_server      = #ffffff #415364 bold
+tab_home        = #84ce88 #415364 bold
+tab_active      = #ffffff #303e4a bold
+tab_data        = #b7c5d1 #415364
+tab_msg         = #ffffff #415364 bold
+tab_hilight     = #ffffff #e74c3c bold
+tab_quiet       = #9aa8b5 #415364 italic
+tab_quiet_act   = #ffffff #303e4a bold
+status          = #b7c5d1 #415364
+status_hi       = #ffffff #415364
+status_info     = #b7c5d1 #415364
+status_ok       = #97ea70
+status_warn     = #f8c572
+status_high     = #f39c12
+status_crit     = #ff6b61 bold
+status_bat      = #b7c5d1 #303e4a
+input           = #222222 #ffffff
+input_prompt    = #50a656 #ffffff bold
+set_key         = #50a656 #ffffff bold
+set_value       = #222222 #ffffff
+timestamp       = #767676
+separator       = #e7e7e7
+nicklist        = #222222 #ffffff
+nicklist_title  = #767676 #ffffff italic
+nicklist_border = #e7e7e7
+nicklist_op     = #222222 #ffffff bold
+nicklist_voice  = #222222 #ffffff
+msg_self        = #222222 #ffffff bold
+marker          = #e74c3c
+hilight         = #222222 #efe8dc bold
+hilight_text    = #8a6a2f #ffffff bold
+hilight_line    = #222222 #efe8dc
+join            = #1e9e33
+part            = #e0301f
+quit            = #e0301f
+notice          = #0074d9 #ffffff
+action          = #c27c0e #ffffff italic
+info            = #767676
+event           = #767676
+error           = #e74c3c #ffffff bold
+link            = #50a656 default
+menu            = #222222 #ffffff
+menu_border     = #e7e7e7
+menu_sel        = #ffffff #303e4a bold
+plugin          = #ffffff #4a9b50 bold
+
+[nicks]
+palette = #107ead #a86500 #008a3c #e00096 #f0000c #000094 #006441 #00566e #e6006b #0d8766 #00857e #e62600 #095092 #000bde #007e9e #c75300
+
+[layout]
+nicklist       = on
+nicklist_width = 18
+tab_bar_position = left
+tab_bar_width  = 22
+nick_width     = 14
+timestamp      = %H:%M
+frame_radius   = 5
+frame_gap      = 5
+frame_shadow   = on
+font           = -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif

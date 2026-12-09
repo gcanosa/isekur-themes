@@ -16,5 +16,21 @@
     "file": "themes/mc.theme",
     "sha256": "7e6bf8a40919cb0a72b2b5843cbf7f2fb6a481d4749783857f1d3ceefb68fe8a",
     "added": "2026-12-03"
+  },
+  {
+    "name": "lounge",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
+    "file": "themes/lounge.theme",
+    "sha256": ""
+  },
+  {
+    "name": "lounge-morning",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
+    "file": "themes/lounge-morning.theme",
+    "sha256": ""
   }
 ]

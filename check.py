@@ -18,10 +18,11 @@ timestamp separator nicklist nicklist_title nicklist_border nicklist_op nicklist
 hilight_text hilight_line join part quit notice action info event error menu menu_border menu_sel link plugin""".split())
 ATTRS = {"bold", "italic", "underline", "reverse", "dim"}
 NAMES = {"black", "red", "green", "yellow", "blue", "magenta", "cyan", "white", "grey", "gray", "orange", "pink", "purple", "brightwhite"}
-LAYOUT_VALUES = {  # key -> allowed values (None: any text, "int": a whole number)
+LAYOUT_VALUES = {  # key -> allowed values (None: any text, "int": a whole number, "px": a whole number 0-24)
     "nicklist": {"on", "off"}, "nicklist_width": "int", "tab_bar_width": "int", "nick_width": "int",
     "nick_brackets": None, "event_marker": None, "separator": None, "timestamp": None, "font": None,
     "window": {"mac", "win95"}, "mirc_colors": {"on", "off"},
+    "tab_bar_position": {"top", "left", "right"}, "frame_radius": "px", "frame_gap": "px", "frame_shadow": {"on", "off"},
 }
 # the shipped themes (installed with iSekur); a theme here can't take their name
 SHIPPED = set("""ayu ayu-light catppuccin-latte catppuccin-mocha contrast-dark contrast-light dawn dayfox default dracula dusk ember
@@ -141,6 +142,9 @@ def check_theme(path):
         if allowed == "int":
             if not re.fullmatch(r"\d{1,3}", v):
                 errs.append(f"line {n}: [layout] {k} must be a whole number")
+        elif allowed == "px":
+            if not re.fullmatch(r"\d{1,2}", v) or int(v) > 24:
+                errs.append(f"line {n}: [layout] {k} must be a whole number from 0 to 24")
         elif allowed and v not in allowed:
             errs.append(f"line {n}: [layout] {k} must be one of {', '.join(sorted(allowed))}")
     return errs, warns

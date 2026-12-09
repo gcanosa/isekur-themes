@@ -1,0 +1,68 @@
+# lounge-morning: The Lounge's dark Morning theme, ported to iSekur (https://github.com/thelounge/thelounge, MIT).
+# The layout too: the slate sidebar for the tabs, the chat in Morning's dark blue with the nick list on the right,
+# muted times, bare nicks, and in the webchat The Lounge's rounded, shadowed window and sans-serif font.
+
+[colors]
+default         = #f3f3f3 #303e4a
+topic           = #b7c5d1 #303e4a
+tabbar          = #b7c5d1 #415364
+tab_server      = #ffffff #415364 bold
+tab_home        = #84ce88 #415364 bold
+tab_active      = #ffffff #303e4a bold
+tab_data        = #b7c5d1 #415364
+tab_msg         = #ffffff #415364 bold
+tab_hilight     = #ffffff #f92772 bold
+tab_quiet       = #9aa8b5 #415364 italic
+tab_quiet_act   = #ffffff #303e4a bold
+status          = #b7c5d1 #28333d
+status_hi       = #f3f3f3 #28333d
+status_info     = #b7c5d1 #28333d
+status_ok       = #97ea70
+status_warn     = #e6a23c
+status_high     = #f39c12
+status_crit     = #f92772 bold
+status_bat      = #b7c5d1 #415364
+input           = #f3f3f3 #28333d
+input_prompt    = #97ea70 #28333d bold
+set_key         = #77abd9 #303e4a bold
+set_value       = #f3f3f3 #303e4a
+timestamp       = #b7c5d1
+separator       = #28333d
+nicklist        = #b0bacf #303e4a
+nicklist_title  = #b7c5d1 #303e4a italic
+nicklist_border = #28333d
+nicklist_op     = #f3f3f3 #303e4a bold
+nicklist_voice  = #b0bacf #303e4a
+msg_self        = #f3f3f3 #303e4a bold
+marker          = #f92772
+hilight         = #ffffff #4d4332 bold
+hilight_text    = #e6c07b #303e4a bold
+hilight_line    = #f3f3f3 #4d4332
+join            = #97ea70
+part            = #ff6b61
+quit            = #ff6b61
+notice          = #4a90d9 #303e4a
+action          = #f39c12 #303e4a italic
+info            = #b7c5d1
+event           = #b7c5d1
+error           = #f92772 #303e4a bold
+link            = #77abd9 default
+menu            = #f3f3f3 #28333d
+menu_border     = #415364
+menu_sel        = #ffffff #415364 bold
+plugin          = #28333d #84ce88 bold
+
+[nicks]
+palette = #f7adf7 #abf99f #86efdc #c890eb #f9a4b3 #85a7e3 #a8b8ff #b695fc #fc7cb1 #8cb6ea #f9857c #ed9b82 #8df484 #efcc81 #98ecf2 #eef975
+
+[layout]
+nicklist       = on
+nicklist_width = 18
+tab_bar_position = left
+tab_bar_width  = 22
+nick_width     = 14
+timestamp      = %H:%M
+frame_radius   = 5
+frame_gap      = 5
+frame_shadow   = on
+font           = -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif

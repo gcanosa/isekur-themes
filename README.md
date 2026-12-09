@@ -273,8 +273,11 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 | `timestamp` | a time format such as `%H:%M` |
 | `separator`, `nick_brackets`, `event_marker` | text |
 | `font` | a font stack for the webchat |
+| `tab_bar_position` | `top`, `left` or `right`: the terminal's tabs as a bar or a tree down that side (a user's own `/set tab_bar_position` wins) |
 | `window` | `mac` or `win95` (the webchat's dialog buttons) |
 | `mirc_colors` | `on` or `off` (off shows mIRC color codes as plain text) |
+| `frame_radius`, `frame_gap` | `0` to `24` (pixels): the webchat's chat as a window beside the tab list, with rounded corners and a gap of the tab list's color around it |
+| `frame_shadow` | `on` or `off` (a shadow around that window) |
 
 </details>
 
@@ -291,6 +294,7 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 | `[colors]` with `default` set | `[colors]` with no `default` line |
 | `nicklist_width = 18` | `nicklist_width = wide` |
 | `window = win95` | `window = osx` |
+| `frame_radius = 5` | `frame_radius = 40` (24 at most) |
 | `[colors] link = #7aa2f7 default` | `[cheese]` (unknown section) and `cheese = red` (not a key iSekur reads) |
 | A file under 16 KB, named `example-ocean.theme` | A name iSekur ships (`dracula.theme`), or capitals and spaces |
 
