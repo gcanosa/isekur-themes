@@ -1,0 +1,64 @@
+# matrix-light: the Matrix by day, deep green on pale green-white. Written for iSekur; see matrix for the dark one.
+
+[colors]
+default         = #003b0f #eefaf0
+topic           = #00501a #d5efdb
+tabbar          = #00521b #d5efdb
+tab_server      = #003b0f #d5efdb bold
+tab_home        = #007a2a #d5efdb bold
+tab_active      = #eefaf0 #006b24 bold
+tab_data        = #00591d #d5efdb
+tab_msg         = #002d0b #d5efdb bold
+tab_hilight     = #b00020 #d5efdb bold
+tab_quiet       = #4a7d5a #d5efdb italic
+tab_quiet_act   = #eefaf0 #4a7d5a bold
+status          = #00521b #d5efdb
+status_hi       = #002d0b #d5efdb
+status_info     = #00591d #d5efdb
+status_ok       = #007a2a
+status_warn     = #8a6d00
+status_high     = #b35900
+status_crit     = #b00020 bold
+status_bat      = #4a7d5a #bfe3c8
+input           = #002d0b #ffffff
+input_prompt    = #006b24 #ffffff bold
+set_key         = #006b24 #eefaf0 bold
+set_value       = #002d0b #eefaf0
+timestamp       = #4a7d5a
+separator       = #a7d3b2
+nicklist        = #00591d #eefaf0
+nicklist_title  = #4a7d5a #eefaf0 italic
+nicklist_border = #a7d3b2
+nicklist_op     = #002d0b #eefaf0 bold
+nicklist_voice  = #007a2a #eefaf0
+msg_self        = #002d0b #eefaf0 bold
+marker          = #b00020
+hilight         = #ffffff #006b24 bold
+hilight_text    = #002d0b #cdeed6 bold
+hilight_line    = #002d0b #cdeed6
+join            = #007a2a
+part            = #4a7d5a
+quit            = #4a7d5a
+notice          = #8a6d00 #eefaf0 bold
+action          = #005a1c #eefaf0 italic
+info            = #00591d
+event           = #4a7d5a
+error           = #b00020 #eefaf0 bold
+link            = #00662a default underline
+menu            = #00521b #ffffff
+menu_border     = #a7d3b2
+menu_sel        = #eefaf0 #006b24 bold
+plugin          = #eefaf0 #006b24 bold
+
+[nicks]
+palette = #006b24 #008a2e #2e7d32 #00796b #1b5e20 #33691e #558b2f #00695c #3d7a00 #0b7a4b #4e6e00 #00704a #2a6b2a #1f7a5c #5a7a00 #00632f
+
+[layout]
+nicklist       = on
+nicklist_width = 18
+tab_bar_width  = 20
+nick_width     = 12
+timestamp      = %H:%M
+nick_brackets  = <>
+event_marker   = *
+font           = ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace

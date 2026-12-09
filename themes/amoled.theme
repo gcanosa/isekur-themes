@@ -1,0 +1,68 @@
+# amoled: The Lounge's AMOLED theme by realies (https://github.com/realies/thelounge-theme-amoled, MIT), ported to iSekur.
+# True black everywhere, for OLED screens, with blue accents and The Lounge's layout: the tabs down the left and, in the
+# webchat, a rounded window and The Lounge's sans-serif font (no shadow: it would be black on black).
+
+[colors]
+default         = #eeeeee #000000
+topic           = #9b9b9b #000000
+tabbar          = #9b9b9b #000000
+tab_server      = #eeeeee #000000 bold
+tab_home        = #2980b9 #000000 bold
+tab_active      = #eeeeee #111111 bold
+tab_data        = #9b9b9b #000000
+tab_msg         = #ffffff #000000 bold
+tab_hilight     = #3498db #000000 bold
+tab_quiet       = #767676 #000000 italic
+tab_quiet_act   = #eeeeee #111111 bold
+status          = #9b9b9b #000000
+status_hi       = #eeeeee #000000
+status_info     = #9b9b9b #000000
+status_ok       = #3498db
+status_warn     = #f39c12
+status_high     = #e67e22
+status_crit     = #e74c3c bold
+status_bat      = #9b9b9b #222222
+input           = #eeeeee #000000
+input_prompt    = #2980b9 #000000 bold
+set_key         = #3498db #000000 bold
+set_value       = #eeeeee #000000
+timestamp       = #9b9b9b
+separator       = #222222
+nicklist        = #eeeeee #000000
+nicklist_title  = #9b9b9b #000000 italic
+nicklist_border = #222222
+nicklist_op     = #eeeeee #000000 bold
+nicklist_voice  = #9b9b9b #000000
+msg_self        = #eeeeee #000000 bold
+marker          = #2980b9
+hilight         = #000000 #eeeeee bold
+hilight_text    = #3498db #000000 bold
+hilight_line    = #eeeeee #222222
+join            = #3498db
+part            = #ff4136
+quit            = #ff4136
+notice          = #0074d9 #000000
+action          = #f39c12 #000000 italic
+info            = #9b9b9b
+event           = #9b9b9b
+error           = #e74c3c #000000 bold
+link            = #3498db default
+menu            = #eeeeee #111111
+menu_border     = #222222
+menu_sel        = #eeeeee #222222 bold
+plugin          = #000000 #3498db bold
+
+[nicks]
+palette = #f7adf7 #86efdc #f9a4b3 #f497b9 #7fa2e2 #ad88fc #fc71ab #8cb6ea #ed9b82 #ffcce3 #90a1ed #97ea70 #eef975 #ffade1 #7187f2 #f2a4eb
+
+[layout]
+nicklist       = on
+nicklist_width = 18
+tab_bar_position = left
+tab_bar_width  = 22
+nick_width     = 14
+timestamp      = %H:%M
+frame_radius   = 5
+frame_gap      = 5
+frame_shadow   = off
+font           = -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif
