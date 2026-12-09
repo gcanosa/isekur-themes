@@ -9,21 +9,13 @@
     "added": "2026-11-30"
   },
   {
-    "name": "mc",
-    "author": "Koragg Knightwolf",
-    "github": "KoraggKnightWolf",
-    "description": "A MidnightCommander/mc inspired theme.",
-    "file": "themes/mc.theme",
-    "sha256": "7e6bf8a40919cb0a72b2b5843cbf7f2fb6a481d4749783857f1d3ceefb68fe8a",
-    "added": "2026-12-03"
-  },
-  {
     "name": "lounge",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
     "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge.theme",
-    "sha256": ""
+    "sha256": "d66ca32cf54d4b73eb229fd41bf7011d87696d8ab4c7f2e4a5650db2c8a5c0a7",
+    "added": "2026-12-09"
   },
   {
     "name": "lounge-morning",
@@ -31,6 +23,16 @@
     "github": "gcanosa",
     "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge-morning.theme",
-    "sha256": ""
+    "sha256": "eec19229c4aad13b25f0d332e9740a7b3141fda3a87b3ea4d900957505b64e01",
+    "added": "2026-12-09"
+  },
+  {
+    "name": "mc",
+    "author": "Koragg Knightwolf",
+    "github": "KoraggKnightWolf",
+    "description": "A MidnightCommander/mc inspired theme.",
+    "file": "themes/mc.theme",
+    "sha256": "7e6bf8a40919cb0a72b2b5843cbf7f2fb6a481d4749783857f1d3ceefb68fe8a",
+    "added": "2026-12-03"
   }
 ]

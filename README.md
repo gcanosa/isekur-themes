@@ -49,6 +49,8 @@ Generated from [index.json](index.json), which lists every theme here with its a
 | Theme | Author | What it looks like | Install |
 |---|---|---|---|
 | **example-ocean** | Gerardo Canosa | A dark navy theme with cyan and mint accents; the model that docs/template.theme explains line by line<br><a href="screenshots/example-ocean.png"><img src="screenshots/example-ocean.png" alt="example-ocean" width="240"></a> | [.theme](themes/example-ocean.theme) |
+| **lounge** | Gerardo Canosa | The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)<br><a href="screenshots/lounge.png"><img src="screenshots/lounge.png" alt="lounge" width="240"></a> | [.theme](themes/lounge.theme) |
+| **lounge-morning** | Gerardo Canosa | The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)<br><a href="screenshots/lounge-morning.png"><img src="screenshots/lounge-morning.png" alt="lounge-morning" width="240"></a> | [.theme](themes/lounge-morning.theme) |
 | **mc** | Koragg Knightwolf | A MidnightCommander/mc inspired theme.<br><a href="screenshots/mc.png"><img src="screenshots/mc.png" alt="mc" width="240"></a> | [.theme](themes/mc.theme) |
 <!-- themes:end -->
 
