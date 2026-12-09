@@ -65,6 +65,6 @@ timestamp      = %H:%M
 nick_brackets  = <>
 event_marker   = *
 font           = "VT323", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace
-font_size      = 19
+font_size      = 22
 crt            = on
 
