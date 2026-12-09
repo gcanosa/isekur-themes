@@ -41,7 +41,7 @@
     "github": "gcanosa",
     "description": "Green phosphor on black, like falling code, with <nick> brackets and a monospace font",
     "file": "themes/matrix.theme",
-    "sha256": "c5b1e192bad39551a5973f8809206c1dc02b5187a7f1d10820a4a371c111ebc7",
+    "sha256": "f271c2f87adf167ef45340823f7c015e2fa7fda01fda9399071145ea53665ffb",
     "added": "2026-12-09"
   },
   {
@@ -50,7 +50,7 @@
     "github": "gcanosa",
     "description": "The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font",
     "file": "themes/matrix-light.theme",
-    "sha256": "4b7d909fd8775deae01a45303d972796b5cfe5c7fab756c04bad0d3383111b8f",
+    "sha256": "d1804939da26f2b4363d3c2a60f1a95f4071eb7d3534e3bbc19e1b019f002777",
     "added": "2026-12-09"
   },
   {
