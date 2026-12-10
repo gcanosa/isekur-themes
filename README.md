@@ -274,7 +274,7 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 
 | Key | Values |
 |---|---|
-| `nicklist` | `on` or `off` |
+| `nicklist`, `tabbar`, `topicbar` | `on` or `off`: whether the user list, the tab list and the topic bar show when you switch to the theme (Alt+L, Alt+U and Alt+T still toggle them) |
 | `nicklist_width`, `tab_bar_width`, `nick_width` | whole numbers (columns) |
 | `timestamp` | a time format such as `%H:%M` |
 | `separator`, `nick_brackets`, `event_marker` | text |

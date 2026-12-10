@@ -39,6 +39,8 @@ nicklist_border = #2c4a63
 nicklist_op     = #f4a261 #0d1b2a bold   ; operators (@)
 nicklist_voice  = #7ae7c7 #0d1b2a   ; voiced (+)
 msg_self        = #4cc9f0 #0d1b2a bold   ; your own messages, and your nick
+# nick_bracket    = #4cc9f0   ; the < > of nick_brackets; unset: the nick's color
+# nick_bracket_self = #ffb703 ; yours; unset: nick_bracket's
 marker          = #ef476f           ; the mark above missed messages
 hilight         = #ffffff #b5179e bold   ; a line that mentions you
 hilight_text    = #ffd6f0 #0d1b2a   ; the words that mention you
@@ -66,6 +68,8 @@ palette = #4cc9f0 #7ae7c7 #ffb703 #f4a261 #c3a6ff #90e0ef #ffd166 #8ecae6
 [layout]
 # nicklist        = on        on | off: the nick list on the right
 # nicklist_width  = 18        columns for the nick list
+# tabbar          = on        off: start with the tab list hidden (Alt+U brings it back)
+# topicbar        = on        off: start with the topic bar hidden (Alt+T)
 # tab_bar_position = top      top | left | right: the terminal's tabs, as a bar on top or a tree down that side
 #                             (the user's /set tab_bar_position beats it; the webchat's tabs are always down the left)
 # tab_bar_width   = 20        columns for the tab list

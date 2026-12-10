@@ -1,0 +1,69 @@
+# bitchx: the BitchX 1.x console client with its stock settings, on the VGA palette. Colors taken from BitchX's
+# default formats (include/color.h): blue <nick> brackets (yours magenta), grey nicks, the blue status bar, ∙φ∙
+# on server lines. The tab list, user list and topic bar start hidden (Alt+U, Alt+L, Alt+T); activity is in the status bar.
+
+[colors]
+default           = #aaaaaa #000000
+topic             = #ffffff #0000aa
+tabbar            = #aaaaaa #000000
+tab_server        = #aaaaaa #000000 bold
+tab_home          = #55ffff #000000 bold
+tab_active        = #ffffff #0000aa bold
+tab_data          = #00aaaa #000000
+tab_msg           = #ffffff #000000 bold
+tab_hilight       = #ffff55 #000000 bold
+tab_quiet         = #555555 #000000
+tab_quiet_act     = #000000 #555555 bold
+status            = #00aaaa #0000aa
+status_hi         = #ffffff #0000aa bold
+status_info       = #aaaaaa #0000aa
+status_ok         = #55ff55
+status_warn       = #ffff55
+status_high       = #ff5555
+status_crit       = #ff5555 bold
+status_bat        = #555555 #000055
+input             = #aaaaaa #000000
+input_prompt      = #aaaaaa #000000
+set_key           = #55ffff #000000 bold
+set_value         = #ffffff #000000
+timestamp         = #aaaaaa
+separator         = #555555
+nicklist          = #5555ff #000000
+nicklist_title    = #00aaaa #000000
+nicklist_border   = #555555
+nicklist_op       = #55ffff #000000
+nicklist_voice    = #ff55ff #000000
+msg_self          = #aaaaaa #000000
+nick_bracket      = #5555ff #000000 bold
+nick_bracket_self = #ff55ff #000000 bold
+marker            = #555555
+hilight           = #ffff55 #000000 bold
+hilight_text      = #aaaaaa #000000
+hilight_line      = #aaaaaa #000000
+join              = #55ffff
+part              = #aaaaaa
+quit              = #aaaaaa
+notice            = #ff55ff #000000 bold
+action            = #aaaaaa #000000
+info              = #aaaaaa
+event             = #aaaaaa
+error             = #ff5555 #000000 bold
+link              = #55ffff default underline
+menu              = #aaaaaa #0000aa
+menu_border       = #00aaaa
+menu_sel          = #000000 #00aaaa
+plugin            = #ffffff #0000aa bold
+
+[nicks]
+palette = #aaaaaa
+
+[layout]
+nicklist      = off
+tabbar        = off
+topicbar      = off
+nick_width    = 0
+separator     =
+timestamp     = [%H:%M]
+nick_brackets = <>
+event_marker  = ∙φ∙
+font          = "Px437 IBM VGA 8x16", "PxPlus IBM VGA 8x16", "PxPlus IBM VGA8", ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace

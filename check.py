@@ -14,12 +14,12 @@ MAX_BYTES = 16 * 1024
 SECTIONS = {"colors", "nicks", "layout"}
 ELEMENTS = set("""default topic tabbar tab_active tab_server tab_home tab_msg tab_hilight tab_data tab_quiet tab_quiet_act
 status status_hi status_info status_ok status_warn status_high status_crit status_bat input input_prompt set_key set_value
-timestamp separator nicklist nicklist_title nicklist_border nicklist_op nicklist_voice msg_self marker hilight note
+timestamp separator nicklist nicklist_title nicklist_border nicklist_op nicklist_voice msg_self nick_bracket nick_bracket_self marker hilight note
 hilight_text hilight_line join part quit notice action info event error menu menu_border menu_sel link plugin""".split())
 ATTRS = {"bold", "italic", "underline", "reverse", "dim"}
 NAMES = {"black", "red", "green", "yellow", "blue", "magenta", "cyan", "white", "grey", "gray", "orange", "pink", "purple", "brightwhite"}
 LAYOUT_VALUES = {  # key -> allowed values (None: any text, "int": a whole number, "px": a whole number 0-24)
-    "nicklist": {"on", "off"}, "nicklist_width": "int", "tab_bar_width": "int", "nick_width": "int",
+    "nicklist": {"on", "off"}, "tabbar": {"on", "off"}, "topicbar": {"on", "off"}, "nicklist_width": "int", "tab_bar_width": "int", "nick_width": "int",
     "nick_brackets": None, "event_marker": None, "separator": None, "timestamp": None, "font": None,
     "window": {"mac", "win95"}, "mirc_colors": {"on", "off"},
     "tab_bar_position": {"top", "left", "right"}, "font_size": "fs", "crt": {"on", "off"}, "frame_radius": "px", "frame_gap": "px", "frame_shadow": {"on", "off"},
