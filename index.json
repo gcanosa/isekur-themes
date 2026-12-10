@@ -32,7 +32,7 @@
     "github": "gcanosa",
     "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge.theme",
-    "sha256": "3be02a095e942efa190d507b47bbfaed889adfaeb5ceec06e6349a6b8bcadaee",
+    "sha256": "4298fece25a10743c51361565530fb5bf6abb7acdcd7c385db3681db4e547e78",
     "added": "2026-12-09"
   },
   {
@@ -41,7 +41,7 @@
     "github": "gcanosa",
     "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge-morning.theme",
-    "sha256": "3e864f3ce1e419d4f4591912eeb88f395efadb74a2cac002bf26f72094dd77c8",
+    "sha256": "8d3850e7c5ce33cd32047b1aae8c153093040cfdc7fb70b21e82da61764a7681",
     "added": "2026-12-09"
   },
   {
@@ -77,7 +77,7 @@
     "github": "gcanosa",
     "description": "The Lounge's Zenburn theme (by JP Smith) with its layout: low-contrast browns and greens, tabs down the left, rounded window",
     "file": "themes/zenburn.theme",
-    "sha256": "8d4e71413040a4ca99fdf097ad5ce5efec7c62e62166553cdcc13859f900368d",
+    "sha256": "e3de031b4a0d5abcc92dd8e8636b44a62a2eb8dce08159c8abc9b8e68be4650d",
     "added": "2026-12-09"
   }
 ]
