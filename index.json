@@ -14,7 +14,8 @@
     "github": "gcanosa",
     "description": "The old BitchX console client: blue <nick> brackets, blue status bar, no topic bar, tab or user list",
     "file": "themes/bitchx.theme",
-    "sha256": ""
+    "sha256": "47e56d9c6eed489e28a7f517d2a586101821e58f4c6b43f1b22848ee92312d6f",
+    "added": "2026-12-10"
   },
   {
     "name": "example-ocean",
