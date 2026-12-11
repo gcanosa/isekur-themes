@@ -291,6 +291,21 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 </details>
 
 <details>
+<summary><b><code>[formats]</code></b>: your own wording of a few lines</summary>
+<br>
+
+| Key | iSekur's wording | Notes |
+|---|---|---|
+| `join` | `$nick ($host)$account has joined $chan` | starts with `$nick ` and keeps ` has joined ` |
+| `topic` | `Topic: $text` (also `$chan`) | starts with `Topic: ` or `Topic (` |
+| `topic_set` | `Topic set by $nick ($host) on $date` (also `$chan`) | `$ctime` is `$date` as `Sat Nov  8 07:36:50 2014` |
+| `created` | `Channel $chan created $date` | `$ctime` too |
+
+[themes/bitchx.theme](themes/bitchx.theme) uses all four. A new wording shows on lines that arrive after you switch.
+
+</details>
+
+<details>
 <summary><b>Valid and not valid</b>: examples</summary>
 <br>
 

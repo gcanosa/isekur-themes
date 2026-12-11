@@ -11,10 +11,10 @@ import datetime, glob, hashlib, json, os, re, subprocess, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 THEMES = os.path.join(HERE, "themes")
 MAX_BYTES = 16 * 1024
-SECTIONS = {"colors", "nicks", "layout"}
+SECTIONS = {"colors", "nicks", "layout", "formats"}
 ELEMENTS = set("""default topic tabbar tab_active tab_server tab_home tab_msg tab_hilight tab_data tab_quiet tab_quiet_act
 status status_hi status_info status_ok status_warn status_high status_crit status_bat input input_prompt set_key set_value
-timestamp separator nicklist nicklist_title nicklist_border nicklist_op nicklist_voice msg_self nick_bracket nick_bracket_self marker day hilight note
+timestamp separator nicklist nicklist_title nicklist_border nicklist_op nicklist_voice msg_self event_marker event_marker_mid nick_bracket nick_bracket_self marker day hilight note
 hilight_text hilight_line join part quit notice action info event error menu menu_border menu_sel link plugin""".split())
 ATTRS = {"bold", "italic", "underline", "reverse", "dim"}
 NAMES = {"black", "red", "green", "yellow", "blue", "magenta", "cyan", "white", "grey", "gray", "orange", "pink", "purple", "brightwhite"}
@@ -134,6 +134,14 @@ def check_theme(path):
     pal = ini.get("nicks", {}).get("palette", ("", 0))[0].split()
     if len(pal) > 16:
         errs.append("[nicks] palette: at most 16 colors")
+    # iSekur's theme_check: replays, logs and the webchat's folding tell join and topic lines by how they start
+    for k, (v, n) in ini.get("formats", {}).items():
+        if k == "join" and not (v.startswith("$nick ") and " has joined " in v):
+            errs.append(f'line {n}: [formats] join must be "$nick ... has joined ..."')
+        elif k == "topic" and not v.startswith(("Topic: ", "Topic (")):
+            errs.append(f'line {n}: [formats] topic must start with "Topic: " or "Topic ("')
+        elif k not in ("join", "topic", "topic_set", "created"):
+            errs.append(f"line {n}: [formats] {k} is not a key iSekur reads")
     for k, (v, n) in ini.get("layout", {}).items():
         if k not in LAYOUT_VALUES:
             errs.append(f"line {n}: [layout] {k} is not a key iSekur reads")

@@ -37,6 +37,8 @@ msg_self          = #aaaaaa #000000
 nick_bracket      = #5555ff #000000 bold
 nick_bracket_self = #ff55ff #000000 bold
 marker            = #555555
+event_marker      = #555555 bold
+event_marker_mid  = #55ffff bold
 hilight           = #ffff55 #000000 bold
 hilight_text      = #aaaaaa #000000
 hilight_line      = #aaaaaa #000000
@@ -56,6 +58,12 @@ plugin            = #ffffff #0000aa bold
 
 [nicks]
 palette = #aaaaaa
+
+[formats]
+join      = $nick [$host]$account has joined $chan
+topic     = Topic ($chan): $text
+topic_set = Topic ($chan): set by $nick at $ctime
+created   = Channel $chan was created at $ctime
 
 [layout]
 nicklist      = off

@@ -39,6 +39,8 @@ nicklist_border = #2c4a63
 nicklist_op     = #f4a261 #0d1b2a bold   ; operators (@)
 nicklist_voice  = #7ae7c7 #0d1b2a   ; voiced (+)
 msg_self        = #4cc9f0 #0d1b2a bold   ; your own messages, and your nick
+# event_marker    = #555555   ; the first and last character of [layout] event_marker; unset: the line's color
+# event_marker_mid = #55ffff  ; the ones between them; unset: event_marker's
 # nick_bracket    = #4cc9f0   ; the < > of nick_brackets; unset: the nick's color
 # nick_bracket_self = #ffb703 ; yours; unset: nick_bracket's
 marker          = #ef476f           ; the mark above missed messages
@@ -65,6 +67,12 @@ error           = #ef476f #0d1b2a bold   ; errors
 # up to 16 colors; each nick gets one by its name. Leave it out and iSekur uses a default palette.
 # One color means nicks are not colored (mirc-dark does this).
 palette = #4cc9f0 #7ae7c7 #ffb703 #f4a261 #c3a6ff #90e0ef #ffd166 #8ecae6
+
+# [formats]               ; your own wording of these lines (bitchx does). $words are filled in
+# join      = $nick ($host)$account has joined $chan     ; keep "$nick " first and " has joined "
+# topic     = Topic: $text                               ; starts with "Topic: " or "Topic ("; also $chan
+# topic_set = Topic set by $nick ($host) on $date        ; also $chan; $ctime: Sat Nov  8 07:36:50 2014
+# created   = Channel $chan created $date                ; also $ctime
 
 [layout]
 # nicklist        = on        on | off: the nick list on the right
