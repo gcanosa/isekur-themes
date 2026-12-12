@@ -14,7 +14,7 @@
     "github": "gcanosa",
     "description": "Old BitchX look. Update iSekur before installing: blue <nick> brackets, blue status bar, no panels",
     "file": "themes/bitchx.theme",
-    "sha256": "3c1e2f021eb9b761bd6726c78b2b1e9946fceaf1cea42b96a49ed8276861d8ad",
+    "sha256": "d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce",
     "added": "2026-12-10"
   },
   {
@@ -32,7 +32,7 @@
     "github": "gcanosa",
     "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge.theme",
-    "sha256": "4298fece25a10743c51361565530fb5bf6abb7acdcd7c385db3681db4e547e78",
+    "sha256": "cef5696ea054ebf0a1e6cec9b34c0425bc2430bcec75d391471aea5ff0f33207",
     "added": "2026-12-09"
   },
   {
@@ -41,7 +41,7 @@
     "github": "gcanosa",
     "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge-morning.theme",
-    "sha256": "8d3850e7c5ce33cd32047b1aae8c153093040cfdc7fb70b21e82da61764a7681",
+    "sha256": "ac1ea8e600759df646675e7a870a3243c6aba23a591c2cb26f8ec453bbce9db8",
     "added": "2026-12-09"
   },
   {
@@ -50,7 +50,7 @@
     "github": "gcanosa",
     "description": "Green phosphor on black, like falling code, with <nick> brackets and a monospace font",
     "file": "themes/matrix.theme",
-    "sha256": "fc2fd792659d23624667d63812ce36ddb95562db05153a9a6ddfa67391272c81",
+    "sha256": "76a80d4b5fb0225216a1be87fb79ea7c7304fcc774305b7faaedcac6e3974fa7",
     "added": "2026-12-09"
   },
   {
@@ -59,7 +59,7 @@
     "github": "gcanosa",
     "description": "The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font",
     "file": "themes/matrix-light.theme",
-    "sha256": "e5aa3d8c7331301f869441a772a0370e574ad89d1f12403fd04ef78f0c54d1af",
+    "sha256": "b47a6a76d73be250b5d600d522bbf544bd804101f7e0908c11841003a063fba6",
     "added": "2026-12-09"
   },
   {
