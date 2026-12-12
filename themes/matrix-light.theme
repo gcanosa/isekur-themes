@@ -18,15 +18,15 @@ status          = #00521b #d5efdb
 status_hi       = #002d0b #d5efdb
 status_info     = #00591d #d5efdb
 status_ok       = #007a2a
-status_warn     = #8a6d00
-status_high     = #b35900
+status_warn     = #806500
+status_high     = #a55200
 status_crit     = #b00020 bold
 status_bat      = #4a7d5a #bfe3c8
 input           = #002d0b #ffffff
 input_prompt    = #006b24 #ffffff bold
 set_key         = #006b24 #eefaf0 bold
 set_value       = #002d0b #eefaf0
-timestamp       = #4a7d5a
+timestamp       = #437151
 separator       = #a7d3b2
 nicklist        = #00591d #eefaf0
 nicklist_title  = #4a7d5a #eefaf0 italic
@@ -53,7 +53,7 @@ menu_sel        = #eefaf0 #006b24 bold
 plugin          = #eefaf0 #006b24 bold
 
 [nicks]
-palette = #006b24 #008a2e #2e7d32 #00796b #1b5e20 #33691e #558b2f #00695c #3d7a00 #0b7a4b #4e6e00 #00704a #2a6b2a #1f7a5c #5a7a00 #00632f
+palette = #006b24 #00842c #2e7d32 #00796b #1b5e20 #33691e #4d7e2a #00695c #3d7a00 #0b7a4b #4e6e00 #00704a #2a6b2a #1f7a5c #5a7a00 #00632f
 
 [layout]
 nicklist       = on
@@ -64,5 +64,5 @@ timestamp      = %H:%M
 nick_brackets  = <>
 event_marker   = *
 font           = "VT323", ui-monospace, "SF Mono", Menlo, Consolas, "DejaVu Sans Mono", monospace
-font_size      = 15
+font_size      = 18
 
