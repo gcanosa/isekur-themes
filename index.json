@@ -6,7 +6,8 @@
     "description": "The Lounge's AMOLED theme (by realies) with its layout: true black with blue accents, tabs down the left, rounded window",
     "file": "themes/amoled.theme",
     "sha256": "6778904900abe5d887b72fb5c65feadbb0b022131cadbec904aba3125c876c20",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "old_sha256": "43f59f9c55a41f34e57a974b5a233d3a2fcfafc2cf967c8a4d4b490c59dafe01"
   },
   {
     "name": "bitchx",
@@ -15,7 +16,8 @@
     "description": "Old BitchX look. Update iSekur before installing: blue <nick> brackets, blue status bar, no panels",
     "file": "themes/bitchx.theme",
     "sha256": "d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce",
-    "added": "2026-12-10"
+    "added": "2026-12-10",
+    "old_sha256": "47e56d9c6eed489e28a7f517d2a586101821e58f4c6b43f1b22848ee92312d6f 3c1e2f021eb9b761bd6726c78b2b1e9946fceaf1cea42b96a49ed8276861d8ad"
   },
   {
     "name": "example-ocean",
@@ -33,7 +35,8 @@
     "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge.theme",
     "sha256": "cef5696ea054ebf0a1e6cec9b34c0425bc2430bcec75d391471aea5ff0f33207",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "old_sha256": "d66ca32cf54d4b73eb229fd41bf7011d87696d8ab4c7f2e4a5650db2c8a5c0a7 3be02a095e942efa190d507b47bbfaed889adfaeb5ceec06e6349a6b8bcadaee 4298fece25a10743c51361565530fb5bf6abb7acdcd7c385db3681db4e547e78"
   },
   {
     "name": "lounge-morning",
@@ -42,7 +45,8 @@
     "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge-morning.theme",
     "sha256": "ac1ea8e600759df646675e7a870a3243c6aba23a591c2cb26f8ec453bbce9db8",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "old_sha256": "eec19229c4aad13b25f0d332e9740a7b3141fda3a87b3ea4d900957505b64e01 3e864f3ce1e419d4f4591912eeb88f395efadb74a2cac002bf26f72094dd77c8 8d3850e7c5ce33cd32047b1aae8c153093040cfdc7fb70b21e82da61764a7681"
   },
   {
     "name": "matrix",
@@ -51,7 +55,8 @@
     "description": "Green phosphor on black, like falling code, with <nick> brackets and a monospace font",
     "file": "themes/matrix.theme",
     "sha256": "76a80d4b5fb0225216a1be87fb79ea7c7304fcc774305b7faaedcac6e3974fa7",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "old_sha256": "c5b1e192bad39551a5973f8809206c1dc02b5187a7f1d10820a4a371c111ebc7 f271c2f87adf167ef45340823f7c015e2fa7fda01fda9399071145ea53665ffb 830766f9135b2d71a2563f2dba2fce330b51cfb3305eb7ad740577d1f7adfa7f fc2fd792659d23624667d63812ce36ddb95562db05153a9a6ddfa67391272c81"
   },
   {
     "name": "matrix-light",
@@ -60,7 +65,8 @@
     "description": "The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font",
     "file": "themes/matrix-light.theme",
     "sha256": "b47a6a76d73be250b5d600d522bbf544bd804101f7e0908c11841003a063fba6",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "old_sha256": "4b7d909fd8775deae01a45303d972796b5cfe5c7fab756c04bad0d3383111b8f d1804939da26f2b4363d3c2a60f1a95f4071eb7d3534e3bbc19e1b019f002777 a6347a5c9a03b865c812e6188ccdc6dc1fc246d86621bcf376bb6e0271e8e57e e5aa3d8c7331301f869441a772a0370e574ad89d1f12403fd04ef78f0c54d1af"
   },
   {
     "name": "mc",
@@ -78,6 +84,7 @@
     "description": "The Lounge's Zenburn theme (by JP Smith) with its layout: low-contrast browns and greens, tabs down the left, rounded window",
     "file": "themes/zenburn.theme",
     "sha256": "e3de031b4a0d5abcc92dd8e8636b44a62a2eb8dce08159c8abc9b8e68be4650d",
-    "added": "2026-12-09"
+    "added": "2026-12-09",
+    "old_sha256": "0cdaca1a298d4b4d7d2f3a46ffd28b17a07c6394a0aafb42dd1c0fe5a4e9b19f 8d4e71413040a4ca99fdf097ad5ce5efec7c62e62166553cdcc13859f900368d"
   }
 ]

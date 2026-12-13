@@ -129,7 +129,8 @@ nothing.
 - `github` (your user name, no `@`) and `contact` (an email or an `https://` page) are optional and public once
   merged: leave out (or leave empty) the ones you don't want shown.
 - `index.json` is a list: put a comma between your entry and the one before it.
-- Leave `sha256` empty and leave out `added` (an empty `"added": ""` is fine too). Both are filled in when your theme
+- Leave `sha256` empty and leave out `added` (an empty `"added": ""` is fine too) and `old_sha256` (the checksums of a theme's
+  earlier versions: by them iSekur offers the update to those who installed one). Both are filled in when your theme
   is merged.
 
 <details open>

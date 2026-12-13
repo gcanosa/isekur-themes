@@ -3,7 +3,9 @@
 
   python3 check.py          check everything (a pull request runs this; exit 1 on any error). A missing or old sha256 and a
                             missing "added" date are only notes: a pull request made on the GitHub website can't work them out
-  python3 check.py --fix    write each theme's sha256 (and a missing "added" date) into index.json and refresh the table in README.md
+  python3 check.py --fix    write each theme's sha256 (and a missing "added" date) into index.json and refresh the table in README.md.
+                            "old_sha256" gets the checksums of the theme's earlier versions, from git: by them iSekur tells an
+                            installed copy that is out of date (it offers the update) from one its owner edited (left alone)
                             (main runs this after every merge and commits the result)
 """
 import datetime, glob, hashlib, json, os, re, subprocess, sys
@@ -167,6 +169,18 @@ def added_on(path):
     return log[-1] if log else datetime.date.today().isoformat()
 
 
+def old_shas(path, entry, sha):
+    """The checksums of the earlier versions of a theme: those listed already (a clone without history keeps them) and git's."""
+    rel = os.path.relpath(path, HERE)
+    git = lambda *a: subprocess.run(["git", "-C", HERE, *a], capture_output=True).stdout
+    old = entry.get("old_sha256", "").split()
+    for commit in reversed(git("log", "--format=%H", "--", rel).decode().split()):
+        body = git("show", f"{commit}:{rel}")
+        if body:
+            old.append(hashlib.sha256(body).hexdigest())
+    return " ".join(dict.fromkeys(h for h in old if h != sha))
+
+
 def check_entry(e):
     """The details iSekur's /theme picker shows."""
     errs = [f"index.json: {f} is empty" for f in ("author", "description") if not e.get(f)]
@@ -179,6 +193,8 @@ def check_entry(e):
         errs.append("index.json: contact over 100 characters")
     if e.get("added") and not re.fullmatch(r"\d{4}-\d\d-\d\d", e["added"]):
         errs.append("index.json: added must be a date, YYYY-MM-DD (python3 check.py --fix fills it)")
+    if not re.fullmatch(r"([0-9a-f]{64}( [0-9a-f]{64})*)?", e.get("old_sha256", "")):
+        errs.append("index.json: old_sha256 is filled in by python3 check.py --fix: leave it out")
     return errs
 
 
@@ -212,6 +228,12 @@ def main():
                     entry["sha256"] = sha
                 else:
                     later.append(f"{name}.theme: the sha256")
+            if fix:
+                old = old_shas(path, entry, sha)
+                if old:
+                    entry["old_sha256"] = old
+                else:
+                    entry.pop("old_sha256", None)
         for e in errs:
             print(f"{name}.theme: {e}")
         failed |= bool(errs)
