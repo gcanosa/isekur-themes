@@ -13,7 +13,7 @@
     "name": "bitchx",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
-    "description": "Old BitchX look. Update iSekur before installing: blue <nick> brackets, blue status bar, no panels",
+    "description": "Old BitchX look: blue <nick> brackets, blue status bar, no panels, the Px437 IBM VGA font. Needs iSekur 0.6.1 or newer",
     "file": "themes/bitchx.theme",
     "sha256": "d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce",
     "added": "2026-12-10",
@@ -52,7 +52,7 @@
     "name": "matrix",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
-    "description": "Green phosphor on black, like falling code, with <nick> brackets and a monospace font",
+    "description": "Green phosphor on black, like falling code, with <nick> brackets and the VT323 font",
     "file": "themes/matrix.theme",
     "sha256": "76a80d4b5fb0225216a1be87fb79ea7c7304fcc774305b7faaedcac6e3974fa7",
     "added": "2026-12-09",
@@ -62,7 +62,7 @@
     "name": "matrix-light",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
-    "description": "The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font",
+    "description": "The Matrix by day: deep green on pale green-white, with <nick> brackets and the VT323 font",
     "file": "themes/matrix-light.theme",
     "sha256": "b47a6a76d73be250b5d600d522bbf544bd804101f7e0908c11841003a063fba6",
     "added": "2026-12-09",
@@ -83,8 +83,8 @@
     "github": "gcanosa",
     "description": "The Lounge's Zenburn theme (by JP Smith) with its layout: low-contrast browns and greens, tabs down the left, rounded window",
     "file": "themes/zenburn.theme",
-    "sha256": "e3de031b4a0d5abcc92dd8e8636b44a62a2eb8dce08159c8abc9b8e68be4650d",
+    "sha256": "54b61577a93ea6159b2621c937f44b354bf29ba711a6635803e66b6301bfd0a9",
     "added": "2026-12-09",
-    "old_sha256": "0cdaca1a298d4b4d7d2f3a46ffd28b17a07c6394a0aafb42dd1c0fe5a4e9b19f 8d4e71413040a4ca99fdf097ad5ce5efec7c62e62166553cdcc13859f900368d"
+    "old_sha256": "0cdaca1a298d4b4d7d2f3a46ffd28b17a07c6394a0aafb42dd1c0fe5a4e9b19f 8d4e71413040a4ca99fdf097ad5ce5efec7c62e62166553cdcc13859f900368d e3de031b4a0d5abcc92dd8e8636b44a62a2eb8dce08159c8abc9b8e68be4650d"
   }
 ]

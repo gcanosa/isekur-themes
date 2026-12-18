@@ -262,7 +262,7 @@ def refresh_readme(index):
     for e in index:
         png = f"screenshots/{e['name']}.png"  # a thumbnail; a click opens the full picture
         shot = f'<br><a href="{png}"><img src="{png}" alt="{e["name"]}" width="240"></a>' if os.path.exists(os.path.join(HERE, png)) else ""
-        rows.append(f"| **{e['name']}** | {e['author']} | {e['description'] + shot} | [.theme](themes/{e['name']}.theme) |")
+        rows.append(f"| **{e['name']}** | {e['author']} | {e['description'].replace('<', '&lt;') + shot} | [.theme](themes/{e['name']}.theme) |")
     block = "<!-- themes:start -->\n" + "\n".join(rows) + "\n<!-- themes:end -->"
     text = re.sub(r"<!-- themes:start -->.*<!-- themes:end -->", lambda m: block, text, flags=re.S)
     open(path, "w", encoding="utf-8").write(text)

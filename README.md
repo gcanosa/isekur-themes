@@ -36,7 +36,7 @@ The 46 themes that come with iSekur are installed with it: try them with `/theme
 people add after that, the rules for making your own, and the [screenshots](screenshots) iSekur's webchat shows
 in `/theme` (for those 46 too).
 
-**Contents:** [Themes](#themes-in-this-repo) · [Install](#install-a-theme) · [Make one](#make-a-theme) ·
+**Contents:** [Themes](#themes-in-this-repo) · [Install](#install-a-theme) · [Fonts](#fonts) · [Make one](#make-a-theme) ·
 [Publish yours](#publish-your-theme) · [The format](#the-format) · [Questions](#questions)
 
 ---
@@ -49,12 +49,12 @@ Generated from [index.json](index.json), which lists every theme here with its a
 | Theme | Author | What it looks like | Install |
 |---|---|---|---|
 | **amoled** | Gerardo Canosa | The Lounge's AMOLED theme (by realies) with its layout: true black with blue accents, tabs down the left, rounded window<br><a href="screenshots/amoled.png"><img src="screenshots/amoled.png" alt="amoled" width="240"></a> | [.theme](themes/amoled.theme) |
-| **bitchx** | Gerardo Canosa | Old BitchX look. Update iSekur before installing: blue <nick> brackets, blue status bar, no panels<br><a href="screenshots/bitchx.png"><img src="screenshots/bitchx.png" alt="bitchx" width="240"></a> | [.theme](themes/bitchx.theme) |
+| **bitchx** | Gerardo Canosa | Old BitchX look: blue &lt;nick> brackets, blue status bar, no panels, the Px437 IBM VGA font. Needs iSekur 0.6.1 or newer<br><a href="screenshots/bitchx.png"><img src="screenshots/bitchx.png" alt="bitchx" width="240"></a> | [.theme](themes/bitchx.theme) |
 | **example-ocean** | Gerardo Canosa | A dark navy theme with cyan and mint accents; the model that docs/template.theme explains line by line<br><a href="screenshots/example-ocean.png"><img src="screenshots/example-ocean.png" alt="example-ocean" width="240"></a> | [.theme](themes/example-ocean.theme) |
 | **lounge** | Gerardo Canosa | The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)<br><a href="screenshots/lounge.png"><img src="screenshots/lounge.png" alt="lounge" width="240"></a> | [.theme](themes/lounge.theme) |
 | **lounge-morning** | Gerardo Canosa | The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)<br><a href="screenshots/lounge-morning.png"><img src="screenshots/lounge-morning.png" alt="lounge-morning" width="240"></a> | [.theme](themes/lounge-morning.theme) |
-| **matrix** | Gerardo Canosa | Green phosphor on black, like falling code, with <nick> brackets and a monospace font<br><a href="screenshots/matrix.png"><img src="screenshots/matrix.png" alt="matrix" width="240"></a> | [.theme](themes/matrix.theme) |
-| **matrix-light** | Gerardo Canosa | The Matrix by day: deep green on pale green-white, with <nick> brackets and a monospace font<br><a href="screenshots/matrix-light.png"><img src="screenshots/matrix-light.png" alt="matrix-light" width="240"></a> | [.theme](themes/matrix-light.theme) |
+| **matrix** | Gerardo Canosa | Green phosphor on black, like falling code, with &lt;nick> brackets and the VT323 font<br><a href="screenshots/matrix.png"><img src="screenshots/matrix.png" alt="matrix" width="240"></a> | [.theme](themes/matrix.theme) |
+| **matrix-light** | Gerardo Canosa | The Matrix by day: deep green on pale green-white, with &lt;nick> brackets and the VT323 font<br><a href="screenshots/matrix-light.png"><img src="screenshots/matrix-light.png" alt="matrix-light" width="240"></a> | [.theme](themes/matrix-light.theme) |
 | **mc** | Koragg Knightwolf | A MidnightCommander/mc inspired theme.<br><a href="screenshots/mc.png"><img src="screenshots/mc.png" alt="mc" width="240"></a> | [.theme](themes/mc.theme) |
 | **zenburn** | Gerardo Canosa | The Lounge's Zenburn theme (by JP Smith) with its layout: low-contrast browns and greens, tabs down the left, rounded window<br><a href="screenshots/zenburn.png"><img src="screenshots/zenburn.png" alt="zenburn" width="240"></a> | [.theme](themes/zenburn.theme) |
 <!-- themes:end -->
@@ -63,7 +63,7 @@ Generated from [index.json](index.json), which lists every theme here with its a
 
 ### From iSekur
 
-Run `/theme` in the terminal or the webchat (iSekur from its git repository, newer than release 0.6). The themes
+Run `/theme` in the terminal or the webchat (iSekur 0.6.1 or newer). The themes
 here are listed under **Available**: move over one to see it, and press **Enter** to install it and switch to it.
 A **◆** marks a theme that didn't come with iSekur; **Alt+U** (or **Delete**) uninstalls it.
 
@@ -80,6 +80,20 @@ curl -L -o ~/.config/isekur/themes/example-ocean.theme \
 
 Then run `/theme example-ocean` in iSekur. It shows at once: **Enter** keeps it, **Esc** goes back, and `/save`
 keeps it after a restart. The webchat uses the same theme.
+
+### Fonts
+
+In the webchat, some themes are made for a font your computer may not have. Without it they work the same, in a plain
+monospace font, and the webchat tells you which one to get:
+
+| Theme | Font | Where to get it |
+|---|---|---|
+| **matrix**, **matrix-light** | VT323 | [Google Fonts](https://fonts.google.com/specimen/VT323) (free, Open Font License) |
+| **bitchx** | Px437 IBM VGA 8x16 | [The Oldschool PC Font Resource](https://int10h.org/oldschool-pc-fonts/) (free, CC BY-SA): take that font out of the pack |
+| **mirc**, **mirc-dark** (they come with iSekur) | Fixedsys Excelsior | [FSEX302.ttf](https://github.com/kika/fixedsys/releases) |
+
+Install the font on the computer the browser runs on, then quit the browser completely and open it again. The other
+themes here use fonts your system already has. The terminal always uses its own font: set it in your terminal's settings.
 
 ## Make a theme
 
@@ -280,7 +294,7 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 | `nicklist_width`, `tab_bar_width`, `nick_width` | whole numbers (columns) |
 | `timestamp` | a time format such as `%H:%M` |
 | `separator`, `nick_brackets`, `event_marker` | text |
-| `font` | a font stack for the webchat |
+| `font` | a font stack for the webchat, ending in `monospace` or `sans-serif` for those without the first ones (say where to get it: see [Fonts](#fonts)) |
 | `tab_bar_position` | `top`, `left` or `right`: the terminal's tabs as a bar or a tree down that side (a user's own `/set tab_bar_position` wins) |
 | `window` | `mac` or `win95` (the webchat's dialog buttons) |
 | `mirc_colors` | `on` or `off` (off shows mIRC color codes as plain text) |
