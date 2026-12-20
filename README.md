@@ -315,8 +315,14 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 | `topic` | `Topic: $text` (also `$chan`) | starts with `Topic: ` or `Topic (` |
 | `topic_set` | `Topic set by $nick ($host) on $date` (also `$chan`) | `$ctime` is `$date` as `Sat Nov  8 07:36:50 2014` |
 | `created` | `Channel $chan created $date` | `$ctime` too |
+| `status` | `[time] [nick(+modes)] [1:network/#chan(+modes)]` | the start of the status bar; activity, lag and the rest follow it. Needs iSekur 0.6.2 |
+| `prompt` | `[#chan]` | before the input line, a space is added; `prompt =` shows none. Phones don't show a prompt. Needs iSekur 0.6.2 |
 
-[themes/bitchx.theme](themes/bitchx.theme) uses all four. A new wording shows on lines that arrive after you switch.
+`status` and `prompt` take `$time`, `$win` (tab number), `$nick`, `$umodes`, `$tab`, `$chan` (channels only), `$query`
+(private chats only), `$users` (how many are in the channel), `$modes` and `$net`. `$umodes` and `$modes` carry their
+`+`. A `{...}` group is left out when a word in it is empty: `{ on $chan{ ($modes)}}`. `\{` and `\}` show a brace.
+
+[themes/bitchx.theme](themes/bitchx.theme) uses the first four and `status`. A new wording shows on lines that arrive after you switch.
 
 </details>
 

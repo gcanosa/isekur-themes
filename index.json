@@ -13,11 +13,18 @@
     "name": "bitchx",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
-    "description": "Old BitchX look: blue <nick> brackets, blue status bar, no panels, the Px437 IBM VGA font. Needs iSekur 0.6.1 or newer",
+    "description": "Old BitchX look: blue <nick> brackets, blue status bar, no panels, the Px437 IBM VGA font. Needs iSekur 0.6.2 or newer",
     "file": "themes/bitchx.theme",
     "sha256": "d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce",
     "added": "2026-12-10",
     "old_sha256": "47e56d9c6eed489e28a7f517d2a586101821e58f4c6b43f1b22848ee92312d6f 3c1e2f021eb9b761bd6726c78b2b1e9946fceaf1cea42b96a49ed8276861d8ad"
+  },
+  {
+    "name": "epic",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "Stock EPIC5: black and white, bright reverse status bar, > prompt, *** lines. Needs iSekur 0.6.2",
+    "file": "themes/epic.theme"
   },
   {
     "name": "example-ocean",
@@ -27,6 +34,20 @@
     "file": "themes/example-ocean.theme",
     "sha256": "8c96f26608afd4083773647c6e24de0ca52263c2d41d14d2460c2e7991c7e5f6",
     "added": "2026-11-30"
+  },
+  {
+    "name": "ircii",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "Stock ircII: black and white, grey reverse-video status bar, *** lines, no timestamps. Needs iSekur 0.6.2",
+    "file": "themes/ircii.theme"
+  },
+  {
+    "name": "irssi",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "irssi's stock look: grey <nick> brackets, blue -!- lines, blue topic and status bars, no side panels",
+    "file": "themes/irssi.theme"
   },
   {
     "name": "lounge",
@@ -76,6 +97,13 @@
     "file": "themes/mc.theme",
     "sha256": "7e6bf8a40919cb0a72b2b5843cbf7f2fb6a481d4749783857f1d3ceefb68fe8a",
     "added": "2026-12-03"
+  },
+  {
+    "name": "weechat",
+    "author": "Gerardo Canosa",
+    "github": "gcanosa",
+    "description": "WeeChat's stock look: grey bars, buffer list left, nick list right, [nick] prompt. Needs iSekur 0.6.2",
+    "file": "themes/weechat.theme"
   },
   {
     "name": "zenburn",

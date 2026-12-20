@@ -73,6 +73,11 @@ palette = #4cc9f0 #7ae7c7 #ffb703 #f4a261 #c3a6ff #90e0ef #ffd166 #8ecae6
 # topic     = Topic: $text                               ; starts with "Topic: " or "Topic ("; also $chan
 # topic_set = Topic set by $nick ($host) on $date        ; also $chan; $ctime: Sat Nov  8 07:36:50 2014
 # created   = Channel $chan created $date                ; also $ctime
+# status    = [$time] $nick{ ($umodes)} $tab             ; the status bar's start (activity, lag... follow it)
+# prompt    = $tab>                                      ; the input's prompt, a space added; empty: none
+#   status and prompt: $time $win $nick $umodes $tab $chan $query $users $modes $net. $umodes and $modes carry
+#   their "+". $chan and $users are empty outside a channel, $query outside a private chat. A {...} with an empty
+#   word is left out; \{ and \} show a brace
 
 [layout]
 # nicklist        = on        on | off: the nick list on the right

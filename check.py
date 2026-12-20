@@ -142,7 +142,7 @@ def check_theme(path):
             errs.append(f'line {n}: [formats] join must be "$nick ... has joined ..."')
         elif k == "topic" and not v.startswith(("Topic: ", "Topic (")):
             errs.append(f'line {n}: [formats] topic must start with "Topic: " or "Topic ("')
-        elif k not in ("join", "topic", "topic_set", "created"):
+        elif k not in ("join", "topic", "topic_set", "created", "status", "prompt"):
             errs.append(f"line {n}: [formats] {k} is not a key iSekur reads")
     for k, (v, n) in ini.get("layout", {}).items():
         if k not in LAYOUT_VALUES:

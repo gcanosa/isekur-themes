@@ -1,0 +1,72 @@
+# epic: EPIC5 with its stock settings, ircii's close relative: a bright white status bar in EPIC's order, and its "> " prompt.
+# Black and white, *** on server lines, no timestamps on lines (/set timestamp %H:%M brings them back).
+
+[colors]
+default         = #aaaaaa #000000
+topic           = #000000 #ffffff
+tabbar          = #000000 #ffffff
+tab_server      = #000000 #ffffff bold
+tab_home        = #000000 #ffffff bold
+tab_active      = #ffffff #000000 bold
+tab_data        = #000000 #ffffff
+tab_msg         = #000000 #ffffff bold
+tab_hilight     = #000000 #ffffff bold underline
+tab_quiet       = #000000 #ffffff italic
+tab_quiet_act   = #ffffff #555555 bold
+status          = #000000 #ffffff
+status_hi       = #000000 #ffffff bold
+status_info     = #000000 #ffffff
+status_ok       = #000000
+status_warn     = #000000 bold
+status_high     = #000000 bold
+status_crit     = #aa0000 bold
+status_bat      = #555555 #ffffff
+input           = #aaaaaa #000000
+input_prompt    = #aaaaaa #000000
+set_key         = #ffffff #000000 bold
+set_value       = #aaaaaa #000000
+timestamp       = #aaaaaa
+separator       = #555555
+nicklist        = #aaaaaa #000000
+nicklist_title  = #ffffff #000000 bold
+nicklist_border = #555555
+nicklist_op     = #ffffff #000000 bold
+nicklist_voice  = #ffffff #000000
+msg_self        = #ffffff #000000 bold
+marker          = #555555
+hilight         = #000000 #aaaaaa bold
+hilight_text    = #ffffff #000000 bold
+hilight_line    = #ffffff #000000
+join            = #aaaaaa
+part            = #aaaaaa
+quit            = #aaaaaa
+notice          = #aaaaaa #000000
+action          = #aaaaaa #000000
+info            = #aaaaaa
+event           = #aaaaaa
+error           = #ffffff #000000 bold
+link            = #ffffff default underline
+menu            = #aaaaaa #000000
+menu_border     = #aaaaaa
+menu_sel        = #000000 #aaaaaa
+plugin          = #000000 #aaaaaa bold
+
+[nicks]
+palette = #aaaaaa
+
+[formats]
+join      = $nick ($host)$account has joined channel $chan
+status    = $time [$win] $nick{ ($umodes)}{ $chan{ ($modes)}}{ (Query: $query)}{ ($net)}
+prompt    = >
+
+[layout]
+nicklist      = off
+tabbar        = off
+topicbar      = off
+nick_width    = 0
+separator     =
+timestamp     = off
+nick_brackets = <>
+event_marker  = ***
+font          = "Px437 IBM VGA 8x16", "PxPlus IBM VGA 8x16", "PxPlus IBM VGA8", ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace
+font_size     = 16
