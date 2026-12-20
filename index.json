@@ -15,16 +15,18 @@
     "github": "gcanosa",
     "description": "Old BitchX look: blue <nick> brackets, blue status bar, no panels, the Px437 IBM VGA font. Needs iSekur 0.6.2 or newer",
     "file": "themes/bitchx.theme",
-    "sha256": "d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce",
+    "sha256": "f7957568c5f5007ba910a433cf50066495f0b7583c998d3ed3fffdd21639e74d",
     "added": "2026-12-10",
-    "old_sha256": "47e56d9c6eed489e28a7f517d2a586101821e58f4c6b43f1b22848ee92312d6f 3c1e2f021eb9b761bd6726c78b2b1e9946fceaf1cea42b96a49ed8276861d8ad"
+    "old_sha256": "47e56d9c6eed489e28a7f517d2a586101821e58f4c6b43f1b22848ee92312d6f 3c1e2f021eb9b761bd6726c78b2b1e9946fceaf1cea42b96a49ed8276861d8ad d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce"
   },
   {
     "name": "epic",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
     "description": "Stock EPIC5: black and white, bright reverse status bar, > prompt, *** lines. Needs iSekur 0.6.2",
-    "file": "themes/epic.theme"
+    "file": "themes/epic.theme",
+    "added": "2026-12-20",
+    "sha256": "cec2dd435c7230d0ded055abcc8f2db948120458b4acb2ae4c7dca83647139ca"
   },
   {
     "name": "example-ocean",
@@ -40,14 +42,18 @@
     "author": "Gerardo Canosa",
     "github": "gcanosa",
     "description": "Stock ircII: black and white, grey reverse-video status bar, *** lines, no timestamps. Needs iSekur 0.6.2",
-    "file": "themes/ircii.theme"
+    "file": "themes/ircii.theme",
+    "added": "2026-12-20",
+    "sha256": "b6f1bc3174fb0d80a25740a1b2eaef97b0d6209261fecb8d6eadfa4f1d8ef742"
   },
   {
     "name": "irssi",
     "author": "Gerardo Canosa",
     "github": "gcanosa",
     "description": "irssi's stock look: grey <nick> brackets, blue -!- lines, blue topic and status bars, no side panels",
-    "file": "themes/irssi.theme"
+    "file": "themes/irssi.theme",
+    "added": "2026-12-20",
+    "sha256": "4f168cb9a1f896466e45090d6bbc452f220298b2cd5a90c7f33200b272fda288"
   },
   {
     "name": "lounge",
@@ -103,7 +109,9 @@
     "author": "Gerardo Canosa",
     "github": "gcanosa",
     "description": "WeeChat's stock look: grey bars, buffer list left, nick list right, [nick] prompt. Needs iSekur 0.6.2",
-    "file": "themes/weechat.theme"
+    "file": "themes/weechat.theme",
+    "added": "2026-12-20",
+    "sha256": "07489972dafd82eefc4ddc0aefec73bab949efbfb177ea53b0b07f0cfe547da0"
   },
   {
     "name": "zenburn",
