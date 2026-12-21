@@ -53,7 +53,8 @@
     "description": "irssi's stock look: grey <nick> brackets, blue -!- lines, blue topic and status bars, no side panels",
     "file": "themes/irssi.theme",
     "added": "2026-12-20",
-    "sha256": "4f168cb9a1f896466e45090d6bbc452f220298b2cd5a90c7f33200b272fda288"
+    "sha256": "11c4ccc46e5a7d991714b8a28219c02e58b51fecf5c79925718e0bb5a450d3c1",
+    "old_sha256": "4f168cb9a1f896466e45090d6bbc452f220298b2cd5a90c7f33200b272fda288"
   },
   {
     "name": "lounge",
@@ -61,9 +62,9 @@
     "github": "gcanosa",
     "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge.theme",
-    "sha256": "cef5696ea054ebf0a1e6cec9b34c0425bc2430bcec75d391471aea5ff0f33207",
+    "sha256": "7af0e012037d1d9960169e0e522a213116681ebbce6e2a19d6a6bd95dafd4f0d",
     "added": "2026-12-09",
-    "old_sha256": "d66ca32cf54d4b73eb229fd41bf7011d87696d8ab4c7f2e4a5650db2c8a5c0a7 3be02a095e942efa190d507b47bbfaed889adfaeb5ceec06e6349a6b8bcadaee 4298fece25a10743c51361565530fb5bf6abb7acdcd7c385db3681db4e547e78"
+    "old_sha256": "d66ca32cf54d4b73eb229fd41bf7011d87696d8ab4c7f2e4a5650db2c8a5c0a7 3be02a095e942efa190d507b47bbfaed889adfaeb5ceec06e6349a6b8bcadaee 4298fece25a10743c51361565530fb5bf6abb7acdcd7c385db3681db4e547e78 cef5696ea054ebf0a1e6cec9b34c0425bc2430bcec75d391471aea5ff0f33207"
   },
   {
     "name": "lounge-morning",
@@ -71,9 +72,9 @@
     "github": "gcanosa",
     "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge-morning.theme",
-    "sha256": "ac1ea8e600759df646675e7a870a3243c6aba23a591c2cb26f8ec453bbce9db8",
+    "sha256": "496b8b69a03d05e001ee89d9a32e15ad4dea4ea77062df069d75cebd45e5af32",
     "added": "2026-12-09",
-    "old_sha256": "eec19229c4aad13b25f0d332e9740a7b3141fda3a87b3ea4d900957505b64e01 3e864f3ce1e419d4f4591912eeb88f395efadb74a2cac002bf26f72094dd77c8 8d3850e7c5ce33cd32047b1aae8c153093040cfdc7fb70b21e82da61764a7681"
+    "old_sha256": "eec19229c4aad13b25f0d332e9740a7b3141fda3a87b3ea4d900957505b64e01 3e864f3ce1e419d4f4591912eeb88f395efadb74a2cac002bf26f72094dd77c8 8d3850e7c5ce33cd32047b1aae8c153093040cfdc7fb70b21e82da61764a7681 ac1ea8e600759df646675e7a870a3243c6aba23a591c2cb26f8ec453bbce9db8"
   },
   {
     "name": "matrix",
@@ -111,7 +112,8 @@
     "description": "WeeChat's stock look: grey bars, buffer list left, nick list right, [nick] prompt. Needs iSekur 0.6.2",
     "file": "themes/weechat.theme",
     "added": "2026-12-20",
-    "sha256": "07489972dafd82eefc4ddc0aefec73bab949efbfb177ea53b0b07f0cfe547da0"
+    "sha256": "e903c5385245615555b4088124ee65d961907fc75812ac093091a608872bd18f",
+    "old_sha256": "07489972dafd82eefc4ddc0aefec73bab949efbfb177ea53b0b07f0cfe547da0"
   },
   {
     "name": "zenburn",

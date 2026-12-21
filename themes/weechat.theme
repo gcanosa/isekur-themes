@@ -7,7 +7,7 @@ topic           = #d0d0d0 #1c1c1c
 tabbar          = #d0d0d0 #000000
 tab_server      = #d0d0d0 #000000
 tab_home        = #d0d0d0 #000000
-tab_active      = #ffffff #005faf bold
+tab_active      = #ffffff #00005f bold
 tab_data        = #d0d0d0 #000000
 tab_msg         = #ffff55 #000000
 tab_hilight     = #ff55ff #000000 bold
@@ -22,25 +22,26 @@ status_high     = #ff5555
 status_crit     = #ff5555 bold
 status_bat      = #767676 #303030
 input           = #d0d0d0 #000000
-input_prompt    = #00cdcd #000000
+input_prompt    = #55ffff #000000
 set_key         = #00cdcd #000000 bold
 set_value       = #ffffff #000000
 timestamp       = #d0d0d0
 separator       = #005f87
 nicklist        = #d0d0d0 #000000
 nicklist_title  = #00cdcd #000000
-nicklist_border = #005f87
+nicklist_border = #303030
 nicklist_op     = #55ff55 #000000
 nicklist_voice  = #ffff55 #000000
 msg_self        = #ffffff #000000 bold
 marker          = #cd00cd
+day             = #00cdcd
 hilight         = #ffff55 #af0000 bold
 hilight_text    = #d0d0d0 #000000
 hilight_line    = #d0d0d0 #000000
 join            = #55ff55
 part            = #ff5555
 quit            = #ff5555
-notice          = #ff55ff #000000
+notice          = #00cd00 #000000
 action          = #ffffff #000000
 info            = #d0d0d0
 event           = #d0d0d0
@@ -52,7 +53,7 @@ menu_sel        = #ffffff #005faf
 plugin          = #ffffff #005faf bold
 
 [nicks]
-palette = #00cdcd #cd00cd #00cd00 #cd8500 #5c5cff #55ffff #ff55ff #55ff55
+palette = #00cdcd #cd00cd #00cd00 #cd8500 #5c5cff #55ffff #ff55ff #55ff55 #0087af #00af5f #00afd7 #00d700 #00ffaf #5f5fff #5faf00 #5fd7d7
 
 [formats]
 status = [$time]{ [irc/$net]} $win:$tab{($modes)}{\{$users\}}

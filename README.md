@@ -296,6 +296,7 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 |---|---|
 | `nicklist`, `tabbar`, `topicbar` | `on` or `off`: whether the user list, the tab list and the topic bar show when you switch to the theme (Alt+L, Alt+U and Alt+T still toggle them) |
 | `nicklist_width`, `tab_bar_width`, `nick_width` | whole numbers (columns) |
+| `nicklist_groups` | `on` or `off`: a heading over each rank in the user list (Operators, Voiced, Users). Needs iSekur 0.6.3 |
 | `timestamp` | a time format such as `%H:%M` |
 | `separator`, `nick_brackets`, `event_marker` | text |
 | `font` | a font stack for the webchat, ending in `monospace` or `sans-serif` for those without the first ones (say where to get it: see [Fonts](#fonts)) |

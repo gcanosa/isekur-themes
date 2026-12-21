@@ -4,7 +4,7 @@
 
 [colors]
 default         = #222222 #ffffff
-topic           = #6c797a #ffffff
+topic           = #767676 #ffffff
 tabbar          = #b7c5d1 #415364
 tab_server      = #84ce88 #415364 bold
 tab_home        = #84ce88 #415364 bold
@@ -29,27 +29,28 @@ set_value       = #222222 #ffffff
 timestamp       = #696969
 separator       = #e7e7e7
 nicklist        = #222222 #ffffff
-nicklist_title  = #767676 #ffffff italic
+nicklist_title  = #767676 #ffffff
 nicklist_border = #e7e7e7
 nicklist_op     = #222222 #ffffff bold
 nicklist_voice  = #222222 #ffffff
 msg_self        = #222222 #ffffff bold
 marker          = #e74c3c
+day             = #006b3b
 hilight         = #222222 #efe8dc bold
-hilight_text    = #82642c #ffffff bold
+hilight_text    = #222222 #efe8dc
 hilight_line    = #222222 #efe8dc
 join            = #1a892c
 part            = #e0301f
 quit            = #e0301f
 notice          = #0074d9 #ffffff
-action          = #925e0b #ffffff italic
+action          = #925e0b #ffffff
 info            = #767676
 event           = #767676
 error           = #e22e1c #ffffff bold
 link            = #408545 default
 menu            = #222222 #ffffff
 menu_border     = #e7e7e7
-menu_sel        = #ffffff #303e4a bold
+menu_sel        = #222222 #e5e5e5
 plugin          = #ffffff #408545 bold
 
 [nicks]

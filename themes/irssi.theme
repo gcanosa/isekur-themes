@@ -4,7 +4,7 @@
 
 [colors]
 default          = #aaaaaa #000000
-topic            = #ffffff #0000aa
+topic            = #aaaaaa #0000aa
 tabbar           = #aaaaaa #000000
 tab_server       = #aaaaaa #000000 bold
 tab_home         = #55ffff #000000 bold
@@ -37,7 +37,7 @@ msg_self         = #ffffff #000000 bold
 nick_bracket     = #555555 #000000
 marker           = #5555ff
 event_marker     = #5555ff
-event_marker_mid = #ffffff bold
+event_marker_mid = #aaaaaa
 hilight          = #ffff55 #000000 bold
 hilight_text     = #aaaaaa #000000
 hilight_line     = #aaaaaa #000000
