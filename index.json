@@ -62,9 +62,9 @@
     "github": "gcanosa",
     "description": "The Lounge's light Default theme and layout: slate sidebar, white chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge.theme",
-    "sha256": "7af0e012037d1d9960169e0e522a213116681ebbce6e2a19d6a6bd95dafd4f0d",
+    "sha256": "048c21b71c01a72c6a3e3b6b72f31ed29f80201b8a673f7ea9d14ebe87654a1e",
     "added": "2026-12-09",
-    "old_sha256": "d66ca32cf54d4b73eb229fd41bf7011d87696d8ab4c7f2e4a5650db2c8a5c0a7 3be02a095e942efa190d507b47bbfaed889adfaeb5ceec06e6349a6b8bcadaee 4298fece25a10743c51361565530fb5bf6abb7acdcd7c385db3681db4e547e78 cef5696ea054ebf0a1e6cec9b34c0425bc2430bcec75d391471aea5ff0f33207"
+    "old_sha256": "d66ca32cf54d4b73eb229fd41bf7011d87696d8ab4c7f2e4a5650db2c8a5c0a7 3be02a095e942efa190d507b47bbfaed889adfaeb5ceec06e6349a6b8bcadaee 4298fece25a10743c51361565530fb5bf6abb7acdcd7c385db3681db4e547e78 cef5696ea054ebf0a1e6cec9b34c0425bc2430bcec75d391471aea5ff0f33207 7af0e012037d1d9960169e0e522a213116681ebbce6e2a19d6a6bd95dafd4f0d"
   },
   {
     "name": "lounge-morning",
@@ -72,9 +72,9 @@
     "github": "gcanosa",
     "description": "The Lounge's dark Morning theme and layout: slate sidebar, dark blue chat, sans-serif font (colors from The Lounge, MIT)",
     "file": "themes/lounge-morning.theme",
-    "sha256": "496b8b69a03d05e001ee89d9a32e15ad4dea4ea77062df069d75cebd45e5af32",
+    "sha256": "2d80347e168506e617bf68f6b6b0af720544820aae7d74cf8cc9d4385e5b5cad",
     "added": "2026-12-09",
-    "old_sha256": "eec19229c4aad13b25f0d332e9740a7b3141fda3a87b3ea4d900957505b64e01 3e864f3ce1e419d4f4591912eeb88f395efadb74a2cac002bf26f72094dd77c8 8d3850e7c5ce33cd32047b1aae8c153093040cfdc7fb70b21e82da61764a7681 ac1ea8e600759df646675e7a870a3243c6aba23a591c2cb26f8ec453bbce9db8"
+    "old_sha256": "eec19229c4aad13b25f0d332e9740a7b3141fda3a87b3ea4d900957505b64e01 3e864f3ce1e419d4f4591912eeb88f395efadb74a2cac002bf26f72094dd77c8 8d3850e7c5ce33cd32047b1aae8c153093040cfdc7fb70b21e82da61764a7681 ac1ea8e600759df646675e7a870a3243c6aba23a591c2cb26f8ec453bbce9db8 496b8b69a03d05e001ee89d9a32e15ad4dea4ea77062df069d75cebd45e5af32"
   },
   {
     "name": "matrix",
