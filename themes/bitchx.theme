@@ -76,4 +76,4 @@ timestamp     = [%H:%M]
 nick_brackets = <>
 event_marker  = ∙φ∙
 font          = "Px437 IBM VGA 8x16", "PxPlus IBM VGA 8x16", "PxPlus IBM VGA8", ui-monospace, Menlo, Consolas, "DejaVu Sans Mono", monospace
-font_size     = 16
+font_size     = 20

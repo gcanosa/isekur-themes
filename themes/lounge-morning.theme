@@ -72,4 +72,4 @@ frame_radius   = 5
 frame_gap      = 5
 frame_shadow   = on
 font           = -apple-system, system-ui, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif
-font_size      = 16
+font_size      = 18
