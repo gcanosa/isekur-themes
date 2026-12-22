@@ -32,7 +32,7 @@ One small text file colors both the terminal and the webchat.
 
 </div>
 
-The 46 themes that come with iSekur are installed with it: try them with `/theme`. This repo holds the themes
+The 48 themes that come with iSekur are installed with it: try them with `/theme`. This repo holds the themes
 people add after that, the rules for making your own, and the [screenshots](screenshots) iSekur's webchat shows
 in `/theme` (for those 46 too).
 
