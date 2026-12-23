@@ -65,6 +65,7 @@ topic     = Topic ($chan): $text
 topic_set = Topic ($chan): set by $nick at $ctime
 created   = Channel $chan was created at $ctime
 status    = [$time][$nick{($umodes)}]{ [$chan{($modes)}]}{ [Query: $query]}
+whois     = %G┌────────%g─%G──%g──%G─%g─────────%K─%g──%K──%g─%K──────────-─ ──  ─   -\n%G│ %W$nick %K(%n$address%K)\n%G│ %Wi%nrcname  %K:%n %|$name\n%g│ %Wc%nhannels %K:%n %|$channels\n%K│ %Ws%nerver   %K:%n %|$server{ ($about)}\n%K│ %Wa%nway     %K:%n %|$away\n%K| %Ws%ntatus   %K:%n %|$status\n%K| %Wa%nctually %K:%n %|$real\n%K| %Wm%nodes    %K:%n %|$modes\n%K| %Wi%nnfo     %K:%n %|$info\n%K: %Wi%ndle     %K:%n %|$idle{ (signon: $signon)}
 
 [layout]
 nicklist      = off

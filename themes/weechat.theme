@@ -58,6 +58,7 @@ palette = #00cdcd #cd00cd #00cd00 #cd8500 #5c5cff #55ffff #ff55ff #55ff55 #0087a
 [formats]
 status = [$time]{ [irc/$net]} $win:$tab{($modes)}{\{$users\}}
 prompt = {[$nick{($umodes)}]}
+whois     = %g[%c$nick%g] (%c$address%g)%n: $name\n%g[%c$nick%g]%n %|is away: $away\n%g[%c$nick%g]%n %|$channels\n%g[%c$nick%g]%n %|$server{ %g(%n$about%g)}\n%g[%c$nick%g]%n %|is $status\n%g[%c$nick%g]%n %|is actually $real\n%g[%c$nick%g]%n %|is using modes $modes\n%g[%c$nick%g]%n %|$info\n%g[%c$nick%g]%n %|idle: %c$idle%n{, signon at: %c$signon}\n%g[%c$nick%g]%n %|End of /WHOIS list.
 
 [layout]
 nicklist         = on

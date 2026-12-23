@@ -60,6 +60,7 @@ palette = #aaaaaa
 
 [formats]
 join      = $nick [$host]$account has joined $chan
+whois     = %B-%n!%B-%n %_$nick%_ [$address]\n%B-%n!%B-%n  ircname  : %|$name\n%B-%n!%B-%n  away     : %|$away\n%B-%n!%B-%n  hostname : %|$real\n%B-%n!%B-%n  channels : %|$channels\n%B-%n!%B-%n  server   : %|$server{ [$about]}\n%B-%n!%B-%n  modes    : %|$modes\n%B-%n!%B-%n           : %|is %_$status%_\n%B-%n!%B-%n           : %|$info\n%B-%n!%B-%n  idle     : %|$idle{ [signon: $signon]}\n%B-%n!%B-%n End of WHOIS
 
 [layout]
 nicklist      = off

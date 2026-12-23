@@ -58,6 +58,7 @@ palette = #aaaaaa
 join      = $nick ($host)$account has joined channel $chan
 status    = [$win] $time $nick{ ($umodes)}{ on $chan{ ($modes)}}{ [Query: $query]}{ via $net} * type /help for help
 prompt    =
+whois     = *** %|$nick is $address ($name)\n*** %|on channels: $channels\n*** %|on irc via server $server{ ($about)}\n*** %|$nick is away: $away\n*** %|$nick is $status\n*** %|$nick is actually $real\n*** %|$nick is using modes $modes\n*** %|$nick $info\n*** %|$nick has been idle $idle{, signed on at $signon}
 
 [layout]
 nicklist      = off

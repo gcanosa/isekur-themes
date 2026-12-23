@@ -322,12 +322,18 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 | `created` | `Channel $chan created $date` | `$ctime` too |
 | `status` | `[time] [nick(+modes)] [1:network/#chan(+modes)]` | the start of the status bar; activity, lag and the rest follow it. Needs iSekur 0.6.2 |
 | `prompt` | `[#chan]` | before the input line, a space is added; `prompt =` shows none. Phones don't show a prompt. Needs iSekur 0.6.2 |
+| `whois` | a card in the webchat, a frame in the terminal | your own rows, `\n` between them. Needs iSekur 0.6.3 |
 
 `status` and `prompt` take `$time`, `$win` (tab number), `$nick`, `$umodes`, `$tab`, `$chan` (channels only), `$query`
 (private chats only), `$users` (how many are in the channel), `$modes` and `$net`. `$umodes` and `$modes` carry their
 `+`. A `{...}` group is left out when a word in it is empty: `{ on $chan{ ($modes)}}`. `\{` and `\}` show a brace.
 
-[themes/bitchx.theme](themes/bitchx.theme) uses the first four and `status`. A new wording shows on lines that arrive after you switch.
+[themes/bitchx.theme](themes/bitchx.theme) uses the first four, `status` and `whois`. A new wording shows on lines that arrive after you switch (a whois changes at once).
+
+`whois` takes `$nick`, `$name`, `$address`, `$real` (the real host), `$server`, `$about` (the server's description), `$channels`, `$away`, `$modes`,
+`$idle`, `$signon`, `$status` (`an IRC operator`, `using a secure connection`, `logged in as x`...) and `$info` (anything else the server says).
+A row with an empty word is left out, and one with `$status` or `$info` comes once for each. Colors are irssi's and BitchX's codes: `%K` `%G` `%c`...,
+`%_` bold, `%n` back to normal; `%|` marks where a long row goes on. With `nick_width = 0`, write your client's marker (`-!-`, `***`) yourself.
 
 </details>
 
