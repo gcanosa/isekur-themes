@@ -15,9 +15,9 @@
     "github": "gcanosa",
     "description": "Old BitchX look: blue <nick> brackets, blue status bar, no panels, the Px437 IBM VGA font. Needs iSekur 0.6.2 or newer",
     "file": "themes/bitchx.theme",
-    "sha256": "5e12a6674a9c48ed31beda648dd8644627e0f2c8e6f3037975f6f73e30424685",
+    "sha256": "7523149ccc323989122175445e747b53966d514ac25d090b532f8b326c848e7b",
     "added": "2026-12-10",
-    "old_sha256": "47e56d9c6eed489e28a7f517d2a586101821e58f4c6b43f1b22848ee92312d6f 3c1e2f021eb9b761bd6726c78b2b1e9946fceaf1cea42b96a49ed8276861d8ad d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce f7957568c5f5007ba910a433cf50066495f0b7583c998d3ed3fffdd21639e74d"
+    "old_sha256": "47e56d9c6eed489e28a7f517d2a586101821e58f4c6b43f1b22848ee92312d6f 3c1e2f021eb9b761bd6726c78b2b1e9946fceaf1cea42b96a49ed8276861d8ad d6ff413893e56074329046f76e476fea1b81fd8fedbfcba2462376a30ac662ce f7957568c5f5007ba910a433cf50066495f0b7583c998d3ed3fffdd21639e74d 5e12a6674a9c48ed31beda648dd8644627e0f2c8e6f3037975f6f73e30424685"
   },
   {
     "name": "epic",
@@ -26,8 +26,8 @@
     "description": "Stock EPIC5: black and white, bright reverse status bar, > prompt, *** lines. Needs iSekur 0.6.2",
     "file": "themes/epic.theme",
     "added": "2026-12-20",
-    "sha256": "771e3543996b45871dea31ffc309cc69c90c742f54afc02a706647604e46cf37",
-    "old_sha256": "cec2dd435c7230d0ded055abcc8f2db948120458b4acb2ae4c7dca83647139ca"
+    "sha256": "2a43c53fb57a49d865c0c1e8961aa1c2f99c51379d90d2ccdcc3b144ac0d134f",
+    "old_sha256": "cec2dd435c7230d0ded055abcc8f2db948120458b4acb2ae4c7dca83647139ca 771e3543996b45871dea31ffc309cc69c90c742f54afc02a706647604e46cf37"
   },
   {
     "name": "example-ocean",
@@ -45,8 +45,8 @@
     "description": "Stock ircII: black and white, grey reverse-video status bar, *** lines, no timestamps. Needs iSekur 0.6.2",
     "file": "themes/ircii.theme",
     "added": "2026-12-20",
-    "sha256": "14ba16391246874acb982605718eee81102f2156d5667beb27aa55a7e89ac931",
-    "old_sha256": "b6f1bc3174fb0d80a25740a1b2eaef97b0d6209261fecb8d6eadfa4f1d8ef742"
+    "sha256": "c89e31209d20e02852862fdd6af9940ab272947c6cf8b74386cd8ee3a998ad48",
+    "old_sha256": "b6f1bc3174fb0d80a25740a1b2eaef97b0d6209261fecb8d6eadfa4f1d8ef742 14ba16391246874acb982605718eee81102f2156d5667beb27aa55a7e89ac931"
   },
   {
     "name": "irssi",
@@ -55,8 +55,8 @@
     "description": "irssi's stock look: grey <nick> brackets, blue -!- lines, blue topic and status bars, no side panels",
     "file": "themes/irssi.theme",
     "added": "2026-12-20",
-    "sha256": "11c4ccc46e5a7d991714b8a28219c02e58b51fecf5c79925718e0bb5a450d3c1",
-    "old_sha256": "4f168cb9a1f896466e45090d6bbc452f220298b2cd5a90c7f33200b272fda288"
+    "sha256": "45f198ac1deab0556bdb047bc1e9d6f94b5a131384c12121660d0c4d23134f60",
+    "old_sha256": "4f168cb9a1f896466e45090d6bbc452f220298b2cd5a90c7f33200b272fda288 11c4ccc46e5a7d991714b8a28219c02e58b51fecf5c79925718e0bb5a450d3c1"
   },
   {
     "name": "lounge",
@@ -114,8 +114,8 @@
     "description": "WeeChat's stock look: grey bars, buffer list left, nick list right, [nick] prompt. Needs iSekur 0.6.2",
     "file": "themes/weechat.theme",
     "added": "2026-12-20",
-    "sha256": "e903c5385245615555b4088124ee65d961907fc75812ac093091a608872bd18f",
-    "old_sha256": "07489972dafd82eefc4ddc0aefec73bab949efbfb177ea53b0b07f0cfe547da0"
+    "sha256": "a984048956a6eb164c55ba5060a23913eba6a9905109d737789a9f93649c17bf",
+    "old_sha256": "07489972dafd82eefc4ddc0aefec73bab949efbfb177ea53b0b07f0cfe547da0 e903c5385245615555b4088124ee65d961907fc75812ac093091a608872bd18f"
   },
   {
     "name": "zenburn",
