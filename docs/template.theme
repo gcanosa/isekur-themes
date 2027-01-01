@@ -75,7 +75,7 @@ palette = #4cc9f0 #7ae7c7 #ffb703 #f4a261 #c3a6ff #90e0ef #ffd166 #8ecae6
 # [formats]               ; your own wording of these lines (bitchx does). $words are filled in
 # join      = $nick ($host)$account has joined $chan     ; keep "$nick " first and " has joined "
 # topic     = Topic: $text                               ; starts with "Topic: " or "Topic ("; also $chan
-# topic_set = Topic set by $nick ($host) on $date        ; also $chan; $ctime: Sat Nov  8 07:36:50 2014
+# topic_set = Topic set by $nick on $date                ; also $chan, $host; $ctime: Sat Nov  8 07:36:50 2014
 # created   = Channel $chan created $date                ; also $ctime
 # status    = [$time] $nick{ ($umodes)} $tab             ; the status bar's start (activity, lag... follow it)
 # prompt    = $tab>                                      ; the input's prompt, a space added; empty: none

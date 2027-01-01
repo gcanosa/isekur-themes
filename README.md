@@ -318,7 +318,7 @@ are not colored. Leave the section out and iSekur uses a built-in palette.
 |---|---|---|
 | `join` | `$nick ($host)$account has joined $chan` | starts with `$nick ` and keeps ` has joined ` |
 | `topic` | `Topic: $text` (also `$chan`) | starts with `Topic: ` or `Topic (` |
-| `topic_set` | `Topic set by $nick ($host) on $date` (also `$chan`) | `$ctime` is `$date` as `Sat Nov  8 07:36:50 2014` |
+| `topic_set` | `Topic set by $nick on $date` (also `$chan` and `$host`) | `$ctime` is `$date` as `Sat Nov  8 07:36:50 2014` |
 | `created` | `Channel $chan created $date` | `$ctime` too |
 | `status` | `[time] [nick(+modes)] [1:network/#chan(+modes)]` | the start of the status bar; activity, lag and the rest follow it. Needs iSekur 0.6.2 |
 | `prompt` | `[#chan]` | before the input line, a space is added; `prompt =` shows none. Phones don't show a prompt. Needs iSekur 0.6.2 |
